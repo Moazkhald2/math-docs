@@ -3,12 +3,14 @@ _site/
 _book/
 _html/
 _pdf/
+_freeze/
 
 # macOS
 .DS_Store
 
 # Node
 node_modules/
+package-lock.json
 
 # Python
 __pycache__/
@@ -17,5 +19,13 @@ __pycache__/
 
 # Quarto
 /.quarto/
+*.log
+
+# Typst output
+*.typ.pdf
+
+# Generated files
+exams/data.json
+diagrams/penrose/*.svg
 
 **/*.quarto_ipynb
