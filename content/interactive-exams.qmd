@@ -7,45 +7,33 @@ format:
     number-sections: false
 ---
 
-## Overview
+## Start an Exam
 
-These interactive exams are self-grading and work entirely in your browser. No server or internet connection required after page load.
+[**Open Exam Player →**](/exams/index.html){.btn .btn-primary}
 
-## How to Use
+## Available Exams
 
-1. Navigate to the [Exam Player](/exams/index.html) page
-2. Click **"Browse File"** and select a JSON exam file from the `exams/` directory
-3. Or click **"Run Demo Exam"** to try the built-in sample
-4. Take the exam — your score is calculated instantly with detailed analytics
+| Exam | Level | Questions | Time |
+|------|-------|-----------|------|
+| **Arithmetic & Number Sense** | Primary (Grade 3-6) | 10 | 20 min |
+| **Geometry Basics** | Middle School (Grade 7-9) | 10 | 25 min |
+| **Algebra Fundamentals** | High School | 10 | 30 min |
+| **Trigonometry** | High School (Grade 10-12) | 10 | 25 min |
+| **Calculus I** | High School / College | 10 | 35 min |
 
-## Creating New Exams
+## Features
 
-Create a JSON file in the `exams/` directory with this structure:
+- **Timer** — countdown with visual warnings
+- **Instant grading** — score and percentage on submit
+- **Full review** — see correct/incorrect answers with explanations
+- **MathJax rendering** — all math notation renders properly
+- **Retake** — try again as many times as you want
+- **No server needed** — works entirely in the browser
 
-```json
-{
-  "examTitle": "Algebra Fundamentals - Practice Test",
-  "examDescription": "Test your knowledge of basic algebra concepts",
-  "examTime": 30,
-  "questions": [
-    {
-      "question": "Solve for x: 3x + 7 = 22",
-      "options": ["x = 3", "x = 5", "x = 7", "x = 15"],
-      "correctAnswer": 1,
-      "explanation": "3x + 7 = 22 → 3x = 15 → x = 5"
-    }
-  ]
-}
-```
+## How It Works
 
-### Available Exams
-
-- [Sample Algebra Test](sample-exam.json) — 10 questions on algebra fundamentals
-
-## Advanced: Adaptive Testing
-
-The [Open-Exam-Application](https://github.com/worakorn/Open-Exam-Application) also includes a Computerized Adaptive Testing (CAT) engine in `exam-next.html`. To use it:
-
-1. Download `exam-next.html` from the [GitHub repo](https://github.com/worakorn/Open-Exam-Application)
-2. Place it in the `exams/` directory
-3. Use the same JSON question format — the CAT engine handles difficulty scaling automatically
+1. Click **Open Exam Player** above
+2. Choose a subject from the menu
+3. Answer questions (navigate with Previous/Next)
+4. Submit when done (or when timer runs out)
+5. Review your score and explanations
