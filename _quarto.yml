@@ -4,7 +4,7 @@
 
 book:
   title: "Math Documentation System"
-  author: "Math Department"
+  author: "Mr Moaz Khaled"
   date: "2026"
   chapters:
     - index.qmd
