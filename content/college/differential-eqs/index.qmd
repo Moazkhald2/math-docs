@@ -1,0 +1,95 @@
+---
+title: "Differential Equations"
+type: lesson
+level: college
+grade: 12+
+prerequisites: Calculus II
+---
+
+## Separable Equations
+
+$$\frac{dy}{dx} = f(x)g(y)$$
+
+**Method:** Separate variables and integrate:
+
+$$\frac{dy}{g(y)} = f(x)\,dx \implies \int \frac{dy}{g(y)} = \int f(x)\,dx$$
+
+**Example:** $\frac{dy}{dx} = xy$
+
+$$\frac{dy}{y} = x\,dx \implies \ln|y| = \frac{x^2}{2} + C \implies y = Ce^{x^2/2}$$
+
+## First-Order Linear Equations
+
+$$\frac{dy}{dx} + P(x)y = Q(x)$$
+
+**Method:** Multiply by integrating factor $\mu(x) = e^{\int P\,dx}$:
+
+$$\mu(x)\frac{dy}{dx} + \mu(x)P(x)y = \mu(x)Q(x)$$
+$$\frac{d}{dx}[\mu(x)y] = \mu(x)Q(x)$$
+$$y = \frac{1}{\mu(x)}\int \mu(x)Q(x)\,dx$$
+
+**Example:** $\frac{dy}{dx} + 2y = e^{3x}$
+
+$\mu(x) = e^{\int 2\,dx} = e^{2x}$
+
+$$\frac{d}{dx}(e^{2x}y) = e^{2x}e^{3x} = e^{5x}$$
+$$e^{2x}y = \frac{1}{5}e^{5x} + C$$
+$$y = \frac{1}{5}e^{3x} + Ce^{-2x}$$
+
+## Second-Order Homogeneous
+
+$$ay'' + by' + cy = 0$$
+
+Characteristic equation: $ar^2 + br + c = 0$
+
+| Roots | General Solution |
+|-------|-----------------|
+| Distinct real $r_1, r_2$ | $y = C_1 e^{r_1 x} + C_2 e^{r_2 x}$ |
+| Repeated $r$ | $y = (C_1 + C_2 x) e^{rx}$ |
+| Complex $r = \alpha \pm \beta i$ | $y = e^{\alpha x}(C_1 \cos \beta x + C_2 \sin \beta x)$ |
+
+**Example:** $y'' - 3y' + 2y = 0$
+
+$$r^2 - 3r + 2 = 0 \implies (r-1)(r-2) = 0 \implies r = 1, 2$$
+$$y = C_1 e^{x} + C_2 e^{2x}$$
+
+## Second-Order Non-Homogeneous
+
+$$ay'' + by' + cy = f(x)$$
+
+Solution: $y = y_h + y_p$
+
+- $y_h$: homogeneous solution
+- $y_p$: particular solution (method of undetermined coefficients)
+
+**Example:** $y'' - 3y' + 2y = e^{3x}$
+
+$y_h = C_1 e^{x} + C_2 e^{2x}$ \
+Guess $y_p = Ae^{3x}$: $9A - 9A + 2A = 1 \implies A = \frac{1}{2}$ \
+$y = C_1 e^{x} + C_2 e^{2x} + \frac{1}{2}e^{3x}$
+
+## Laplace Transforms
+
+$$\mathcal{L}\{f(t)\} = \int_0^\infty e^{-st}f(t)\,dt = F(s)$$
+
+### Key Transforms
+
+| $f(t)$ | $F(s)$ |
+|--------|--------|
+| $1$ | $\frac{1}{s}$ |
+| $t^n$ | $\frac{n!}{s^{n+1}}$ |
+| $e^{at}$ | $\frac{1}{s-a}$ |
+| $\sin(at)$ | $\frac{a}{s^2 + a^2}$ |
+| $\cos(at)$ | $\frac{s}{s^2 + a^2}$ |
+| $y'$ | $sY(s) - y(0)$ |
+| $y''$ | $s^2Y(s) - sy(0) - y'(0)$ |
+
+---
+
+## Practice Problems
+
+1. Solve: $\frac{dy}{dx} = 3x^2y$ (separable)
+2. Solve: $\frac{dy}{dx} + y = e^{2x}$ (first-order linear)
+3. Solve: $y'' + 4y = 0$ (homogeneous 2nd order)
+4. Solve using Laplace: $y'' + y = 1$, $y(0) = 0$, $y'(0) = 1$
+5. Solve: $y'' - y' - 12y = 0$

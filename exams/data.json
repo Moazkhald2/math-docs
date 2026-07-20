@@ -1,0 +1,146 @@
+{
+  "examData": [
+    {
+      "id": "sampleexam",
+      "name": "Algebra Fundamentals - Practice Test",
+      "code": "ALGEBRA-FUNDAMENTALS",
+      "duration": 30,
+      "totalMarks": 40,
+      "questions": [
+        {
+          "id": 1,
+          "text": "Solve for <i>x</i>: 3x + 7 = 22",
+          "options": [
+            "x = 3",
+            "x = 5",
+            "x = 7",
+            "x = 15"
+          ],
+          "answer": 1,
+          "solution": "3x + 7 = 22 → 3x = 15 → x = 5"
+        },
+        {
+          "id": 2,
+          "text": "What is the slope of the line y = -2x + 5?",
+          "options": [
+            "m = 2",
+            "m = -2",
+            "m = 5",
+            "m = ½"
+          ],
+          "answer": 1,
+          "solution": "In y = mx + b, the coefficient of x is the slope. Here m = -2."
+        },
+        {
+          "id": 3,
+          "text": "Which is the solution to 2(x − 3) = 10?",
+          "options": [
+            "x = 2",
+            "x = 5",
+            "x = 8",
+            "x = 13"
+          ],
+          "answer": 2,
+          "solution": "2(x − 3) = 10 → 2x − 6 = 10 → 2x = 16 → x = 8"
+        },
+        {
+          "id": 4,
+          "text": "The equation of a line passing through (0, 4) with slope 3 is:",
+          "options": [
+            "y = 3x + 4",
+            "y = 4x + 3",
+            "y = 3x − 4",
+            "y = −3x + 4"
+          ],
+          "answer": 0,
+          "solution": "Using y = mx + b: m = 3, substitute (0,4): 4 = 3(0) + b → b = 4"
+        },
+        {
+          "id": 5,
+          "text": "Solve the system: x + y = 7, x − y = 1",
+          "options": [
+            "(3, 4)",
+            "(4, 3)",
+            "(5, 2)",
+            "(2, 5)"
+          ],
+          "answer": 1,
+          "solution": "Adding: 2x = 8 → x = 4. Then 4 + y = 7 → y = 3"
+        },
+        {
+          "id": 6,
+          "text": "Factor: x² − 5x + 6",
+          "options": [
+            "(x − 2)(x − 3)",
+            "(x + 2)(x + 3)",
+            "(x − 1)(x − 6)",
+            "(x + 1)(x − 6)"
+          ],
+          "answer": 0,
+          "solution": "x² − 5x + 6 = (x − 2)(x − 3) because (−2)(−3) = 6 and (−2) + (−3) = −5"
+        },
+        {
+          "id": 7,
+          "text": "What is the value of √25 + √9?",
+          "options": [
+            "6",
+            "8",
+            "5 + 3 = 8",
+            "√34"
+          ],
+          "answer": 2,
+          "solution": "√25 = 5 and √9 = 3, so 5 + 3 = 8"
+        },
+        {
+          "id": 8,
+          "text": "Simplify: (x²)³",
+          "options": [
+            "x⁵",
+            "x⁶",
+            "x⁸",
+            "x⁹"
+          ],
+          "answer": 1,
+          "solution": "When raising a power to a power, multiply exponents: (x²)³ = x⁶"
+        },
+        {
+          "id": 9,
+          "text": "The perimeter of a rectangle is 40 cm. The length is 4 cm more than twice the width. What is the width?",
+          "options": [
+            "16/3 cm",
+            "12/3 cm",
+            "20/3 cm",
+            "8 cm"
+          ],
+          "answer": 0,
+          "solution": "Let w = width: 40 = 2(2w + 4 + w) → 40 = 6w + 8 → 32 = 6w → w = 16/3"
+        },
+        {
+          "id": 10,
+          "text": "What is the discriminant of x² + 2x + 5 = 0?",
+          "options": [
+            "−16",
+            "−4",
+            "4",
+            "16"
+          ],
+          "answer": 0,
+          "solution": "D = b² − 4ac = 4 − 4(1)(5) = 4 − 20 = −16 → two complex roots"
+        }
+      ]
+    }
+  ],
+  "mockExams": [
+    {
+      "id": "mock_sampleexam",
+      "name": "Algebra Fundamentals - Practice Test",
+      "examCode": "SAMPLEEXAM-MOCK",
+      "examType": "Mock Practice",
+      "subjectIds": [
+        "sampleexam"
+      ],
+      "submissionRule": "anytime"
+    }
+  ],
+  "whiteboardData": {}
+}

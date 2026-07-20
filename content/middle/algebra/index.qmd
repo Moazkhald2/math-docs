@@ -1,0 +1,105 @@
+---
+title: "Introduction to Algebra"
+type: lesson
+level: middle
+grade: 8
+---
+
+## Variables and Expressions
+
+Algebra uses letters (variables) to represent unknown numbers.
+
+$$3x + 5 = 20$$
+
+Here $x$ is the variable, $3x + 5$ is the expression.
+
+### Translating Words to Algebra
+
+| Words | Algebra |
+|-------|---------|
+| A number plus 7 | $x + 7$ |
+| Twice a number | $2x$ |
+| 5 less than a number | $x - 5$ |
+| A number divided by 3 | $\frac{x}{3}$ |
+
+## Solving Linear Equations
+
+### One-Step Equations
+
+$$x + 8 = 15 \implies x = 7$$
+$$3x = 21 \implies x = 7$$
+
+### Two-Step Equations
+
+$$2x + 5 = 13$$
+
+$$\begin{aligned}
+2x + 5 - 5 &= 13 - 5 \\
+2x &= 8 \\
+x &= 4
+\end{aligned}$$
+
+### Variables on Both Sides
+
+$$5x - 3 = 2x + 9$$
+
+$$\begin{aligned}
+5x - 3 - 2x &= 2x + 9 - 2x \\
+3x - 3 &= 9 \\
+3x &= 12 \\
+x &= 4
+\end{aligned}$$
+
+---
+
+## Inequalities
+
+Similar to equations, but with $<, >, \le, \ge$:
+
+$$2x + 3 > 7$$
+
+$$\begin{aligned}
+2x &> 4 \\
+x &> 2
+\end{aligned}$$
+
+**Rule:** When multiplying/dividing by a negative number, flip the inequality sign.
+
+$$-2x < 6 \implies x > -3$$
+
+---
+
+## Graphing on a Number Line
+
+- $x > 2$: open circle at 2, arrow to the right
+- $x \le 5$: closed circle at 5, arrow to the left
+
+---
+
+## Word Problems
+
+**Example:** The sum of a number and twice the number is $24$.
+
+Let $x$ be the number: $x + 2x = 24 \implies 3x = 24 \implies x = 8$
+
+**Example:** A rectangle has perimeter $36$ cm. The length is $3$ cm more than the width.
+
+Let $w$ be width: $2(w + 3) + 2w = 36 \implies 4w + 6 = 36 \implies w = 7.5$ cm
+
+---
+
+## Practice Problems
+
+1. Solve: $4x - 7 = 21$
+2. Solve: $3(x + 2) = 18$
+3. Solve: $2x + 5 = x - 3$
+4. Solve: $3 - 2x \le 7$
+5. A number divided by $4$ equals $9$. Find the number.
+
+::: {.callout-tip}
+## Key Rules
+- Do the same operation to both sides
+- Isolate the variable
+- Check your answer by substituting back
+- Flip inequality when multiplying by negative
+:::

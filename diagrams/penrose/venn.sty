@@ -1,0 +1,21 @@
+-- Venn Diagram: Three overlapping sets
+canvas {
+  width = 400
+  height = 300
+}
+
+forall Set s {
+  shape s.icon = Circle {
+    strokeWidth : 2
+  }
+}
+
+forall Set s; Set t
+where Intersecting(s, t) {
+  ensure overlapping(s.icon, t.icon)
+}
+
+forall Set s; Set t
+where Disjoint(s, t) {
+  ensure disjoint(s.icon, t.icon)
+}

@@ -1,0 +1,5 @@
+-- Three overlapping sets: A∩B, B∩C, A∩C empty
+Set A, B, C
+Intersecting(A, B)
+Intersecting(B, C)
+Disjoint(A, C)

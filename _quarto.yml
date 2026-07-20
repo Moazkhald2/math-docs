@@ -1,0 +1,92 @@
+﻿project:
+  type: book
+  output-dir: _site
+
+book:
+  title: "Math Documentation System"
+  author: "Math Department"
+  date: "2026"
+  chapters:
+    - index.qmd
+    - preview.qmd
+    - part: "Primary (Grade 3-6)"
+      chapters:
+        - content/primary/arithmetic/index.qmd
+        - content/primary/fractions/index.qmd
+        - content/primary/basic-geometry/index.qmd
+    - part: "Middle School (Grade 7-9)"
+      chapters:
+        - content/middle/algebra/index.qmd
+        - content/middle/geometry-proofs/index.qmd
+        - content/middle/statistics/index.qmd
+    - part: "High School (Grade 10-12)"
+      chapters:
+        - content/high/calculus/index.qmd
+        - content/high/trigonometry/index.qmd
+        - content/high/advanced-algebra/index.qmd
+    - part: "College Level"
+      chapters:
+        - content/college/linear-algebra/index.qmd
+        - content/college/calculus-ii/index.qmd
+        - content/college/differential-eqs/index.qmd
+    - part: "Interactive Tools"
+      chapters:
+        - content/interactive-exams.qmd
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: assets/css/custom.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: false
+    mathjax:
+      url: "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          onload="renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false},
+              {left: '\\(', right: '\\)', display: false},
+              {left: '\\[', right: '\\]', display: true}
+            ]
+          });"></script>
+        <script defer src="assets/js/mindmap-setup.js"></script>
+        <script defer src="assets/js/tikz-setup.js"></script>
+  pdf:
+    documentclass: scrreprt
+    papersize: a4
+    fontsize: 11pt
+    geometry:
+      - top=2.5cm
+      - bottom=2.5cm
+      - left=2.5cm
+      - right=2.5cm
+    include-in-header:
+      text: |
+        \usepackage{amsmath}
+        \usepackage{amssymb}
+        \usepackage{amsthm}
+        \usepackage{tikz}
+        \usepackage{pgfplots}
+        \pgfplotsset{compat=1.18}
+        \usepackage{booktabs}
+        \usepackage{longtable}
+
+execute:
+  echo: false
+  warning: false
+
+  bibliography: references.bib
+  citation-style: apa
+
+filters:
+  - lightbox
+  - pseudocode

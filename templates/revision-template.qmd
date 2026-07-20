@@ -1,0 +1,95 @@
+---
+title: "Quadratic Equations - Quick Revision"
+type: revision
+level: high
+grade: 10
+format:
+  html:
+    toc: false
+    number-sections: false
+---
+
+## Key Concepts
+
+::: {.callout-note}
+### Definition
+A **quadratic equation** is an equation of the form $ax^2 + bx + c = 0$, where $a \neq 0$.
+:::
+
+The graph of $y = ax^2 + bx + c$ is a **parabola** with vertex at $x = -\frac{b}{2a}$.
+
+---
+
+## Important Formulas
+
+| Formula | Name | When to Use |
+|---------|------|-------------|
+| $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ | Quadratic Formula | Any quadratic (works always) |
+| $(x - r_1)(x - r_2) = 0$ | Factored Form | When roots are rational |
+| $(x - h)^2 = k$ | Completing Square | Vertex problems |
+| $D = b^2 - 4ac$ | Discriminant | Check nature of roots |
+
+### Discriminant $D$
+
+| Condition | Nature of Roots |
+|-----------|-----------------|
+| $D > 0$ | Two distinct real roots |
+| $D = 0$ | One repeated real root |
+| $D < 0$ | Two complex roots |
+
+---
+
+## Solving Methods
+
+### 1. Factoring
+$$x^2 - 5x + 6 = 0 \implies (x-2)(x-3) = 0 \implies x = 2 \text{ or } x = 3$$
+
+### 2. Quadratic Formula
+$$2x^2 + 3x - 2 = 0 \implies x = \frac{-3 \pm \sqrt{9 + 16}}{4} = \frac{-3 \pm 5}{4}$$
+
+### 3. Completing the Square
+$$x^2 + 6x - 7 = 0 \implies (x+3)^2 = 16 \implies x+3 = \pm 4 \implies x = 1 \text{ or } x = -7$$
+
+---
+
+## Vertex Form
+
+$$y = a(x - h)^2 + k$$
+
+- Vertex at $(h, k)$
+- Axis of symmetry: $x = h$
+- If $a > 0$: opens upward (minimum)
+- If $a < 0$: opens downward (maximum)
+
+### Converting to Vertex Form
+
+Complete the square:
+$$y = x^2 + 6x + 5 = (x^2 + 6x + 9) + 5 - 9 = (x+3)^2 - 4$$
+
+---
+
+## Word Problem Steps
+
+1. Define variables
+2. Write equation using given info
+3. Solve (factor or quadratic formula)
+4. Check which solutions make sense
+5. Answer with units
+
+---
+
+::: {.callout-tip}
+## Common Mistakes
+- Forgetting $\pm$ when taking square roots
+- Not setting equation to $0$ before factoring
+- Losing solutions by dividing by $x$
+- Sign errors in quadratic formula
+:::
+
+## Quick Reference
+
+$$\begin{aligned}
+(a+b)^2 &= a^2 + 2ab + b^2 \\
+(a-b)^2 &= a^2 - 2ab + b^2 \\
+a^2 - b^2 &= (a-b)(a+b) \\
+\end{aligned}$$

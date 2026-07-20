@@ -1,0 +1,65 @@
+---
+title: "Basic Geometry"
+type: lesson
+level: primary
+grade: 6
+---
+
+## 2D Shapes
+
+| Shape | Sides | Angles | Example |
+|-------|-------|--------|---------|
+| Triangle | 3 | 3 | |
+| Square | 4 (equal) | 4 (right) | |
+| Rectangle | 4 (opposite equal) | 4 (right) | |
+| Circle | 0 (curve) | 0 | |
+
+## Perimeter
+
+The distance around a shape:
+
+**Rectangle:** $P = 2l + 2w$ \
+If $l = 8$ cm and $w = 5$ cm: $P = 2(8) + 2(5) = 16 + 10 = 26$ cm
+
+**Square:** $P = 4s$ \
+If $s = 6$ cm: $P = 4 \times 6 = 24$ cm
+
+## Area
+
+The space inside a shape:
+
+| Shape | Formula | Example |
+|-------|---------|---------|
+| Rectangle | $A = l \times w$ | $A = 8 \times 5 = 40$ cm$^2$ |
+| Square | $A = s^2$ | $A = 6^2 = 36$ cm$^2$ |
+| Triangle | $A = \frac{1}{2} \times b \times h$ | $A = \frac{1}{2} \times 10 \times 4 = 20$ cm$^2$ |
+| Circle | $A = \pi r^2$ | $A = \pi \times 3^2 = 28.27$ cm$^2$ |
+
+## Volume
+
+The space inside a 3D shape:
+
+**Rectangular prism:** $V = l \times w \times h$ \
+If $l = 5$ cm, $w = 3$ cm, $h = 4$ cm: $V = 5 \times 3 \times 4 = 60$ cm$^3$
+
+**Cube:** $V = s^3$ \
+If $s = 4$ cm: $V = 4^3 = 64$ cm$^3$
+
+## Real World Examples
+
+| Object | Shape | Measurement |
+|--------|-------|-------------|
+| Book cover | Rectangle | $A = l \times w$ |
+| Pizza | Circle | $A = \pi r^2$ |
+| Dice | Cube | $V = s^3$ |
+| Soccer field | Rectangle | $P = 2(l + w)$ |
+
+---
+
+::: {.callout-tip}
+## Try It Yourself!
+1. Find the perimeter of a rectangle with $l = 12$ cm, $w = 7$ cm.
+2. Find the area of a triangle with $b = 8$ cm, $h = 5$ cm.
+3. A cube has side $s = 6$ cm. Find its volume.
+4. A circle has radius $r = 4$ cm. Find its area. (Use $\pi \approx 3.14$)
+:::

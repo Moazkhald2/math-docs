@@ -1,0 +1,94 @@
+---
+title: "Linear Algebra"
+type: lesson
+level: college
+grade: 12+
+prerequisites: Calculus I, Precalculus
+---
+
+## Vectors
+
+A vector $\vec{v}$ in $\mathbb{R}^n$ is an ordered $n$-tuple:
+
+$$\vec{v} = \begin{bmatrix} v_1 \\ v_2 \\ \vdots \\ v_n \end{bmatrix}$$
+
+### Vector Operations
+
+**Addition:** $\vec{u} + \vec{v} = \begin{bmatrix} u_1 + v_1 \\ u_2 + v_2 \\ \vdots \\ u_n + v_n \end{bmatrix}$
+
+**Scalar multiplication:** $c\vec{v} = \begin{bmatrix} cv_1 \\ cv_2 \\ \vdots \\ cv_n \end{bmatrix}$
+
+**Dot product:** $\vec{u} \cdot \vec{v} = u_1v_1 + u_2v_2 + \cdots + u_nv_n$
+
+**Norm (length):** $\|\vec{v}\| = \sqrt{v_1^2 + v_2^2 + \cdots + v_n^2} = \sqrt{\vec{v} \cdot \vec{v}}$
+
+### Properties of Dot Product
+
+- $\vec{u} \cdot \vec{v} = \|\vec{u}\|\|\vec{v}\|\cos\theta$
+- If $\vec{u} \cdot \vec{v} = 0$, vectors are orthogonal (perpendicular)
+- $\vec{u} \cdot \vec{v} = \vec{v} \cdot \vec{u}$ (commutative)
+
+## Matrices
+
+### Matrix Operations
+
+**Addition:** $A + B$ — add corresponding entries
+
+**Matrix multiplication:** $AB$ — dot product of rows of $A$ with columns of $B$
+
+$$(AB)_{ij} = \sum_{k=1}^{m} A_{ik}B_{kj}$$
+
+### Identity Matrix
+
+$$I_n = \begin{bmatrix} 1 & 0 & \cdots & 0 \\ 0 & 1 & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & 1 \end{bmatrix}$$
+
+## Systems of Linear Equations
+
+$$\begin{cases}
+2x + 3y - z = 5 \\
+x - y + 2z = 1 \\
+3x + 2y + z = 4
+\end{cases}$$
+
+In matrix form: $A\vec{x} = \vec{b}$
+
+$$A = \begin{bmatrix} 2 & 3 & -1 \\ 1 & -1 & 2 \\ 3 & 2 & 1 \end{bmatrix}, \quad
+\vec{b} = \begin{bmatrix} 5 \\ 1 \\ 4 \end{bmatrix}$$
+
+### Gaussian Elimination
+
+Convert to row-echelon form then back-substitute.
+
+## Determinants
+
+For a $2 \times 2$ matrix:
+$$\det\begin{bmatrix} a & b \\ c & d \end{bmatrix} = ad - bc$$
+
+For a $3 \times 3$ matrix:
+$$\det A = \sum_{j=1}^{3} (-1)^{1+j} a_{1j} \det(A_{1j})$$
+
+## Eigenvalues and Eigenvectors
+
+$A\vec{v} = \lambda\vec{v}$ where $\vec{v} \neq \vec{0}$
+
+- $\lambda$ = eigenvalue
+- $\vec{v}$ = eigenvector
+
+### Finding Eigenvalues
+
+Solve the characteristic equation:
+$$\det(A - \lambda I) = 0$$
+
+### Finding Eigenvectors
+
+Solve $(A - \lambda I)\vec{v} = \vec{0}$
+
+---
+
+## Practice Problems
+
+1. Find $\vec{u} \cdot \vec{v}$ where $\vec{u} = (1, 2, -1)$ and $\vec{v} = (3, 0, 4)$
+2. Compute: $\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix} \begin{bmatrix} 5 & 6 \\ 7 & 8 \end{bmatrix}$
+3. Solve: $\begin{cases} x + 2y = 5 \\ 3x - y = 1 \end{cases}$
+4. Find eigenvalues of $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$
+5. Find $\det\begin{bmatrix} 1 & 2 & 3 \\ 0 & 4 & 5 \\ 0 & 0 & 6 \end{bmatrix}$

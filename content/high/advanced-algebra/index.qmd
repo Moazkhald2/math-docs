@@ -1,0 +1,104 @@
+---
+title: "Advanced Algebra"
+type: lesson
+level: high
+grade: 11
+prerequisites: Algebra I, Geometry
+---
+
+## Exponential Functions
+
+$$f(x) = a \cdot b^x$$
+
+- $a$: initial value
+- $b$: growth ($b > 1$) or decay ($0 < b < 1$) factor
+
+**Example:** $f(x) = 3 \cdot 2^x$ doubles every unit
+
+## Logarithmic Functions
+
+Inverse of exponential: $\log_b x = y \iff b^y = x$
+
+### Properties
+
+$$\begin{aligned}
+\log_b(xy) &= \log_b x + \log_b y \\
+\log_b\left(\frac{x}{y}\right) &= \log_b x - \log_b y \\
+\log_b(x^n) &= n \log_b x \\
+\log_b b &= 1, \quad \log_b 1 = 0
+\end{aligned}$$
+
+### Change of Base
+
+$$\log_b a = \frac{\log_c a}{\log_c b}$$
+
+### Natural Log
+
+$$\ln x = \log_e x \quad \text{where } e \approx 2.71828$$
+
+$$\ln e = 1, \quad e^{\ln x} = x$$
+
+## Solving Exponential and Log Equations
+
+**Example 1:** Solve $2^x = 16$
+
+$$2^x = 16 \implies 2^x = 2^4 \implies x = 4$$
+
+**Example 2:** Solve $e^{2x} = 5$
+
+$$\ln(e^{2x}) = \ln 5 \implies 2x = \ln 5 \implies x = \frac{\ln 5}{2}$$
+
+**Example 3:** Solve $\log_2 x + \log_2 3 = 5$
+
+$$\log_2(3x) = 5 \implies 3x = 2^5 = 32 \implies x = \frac{32}{3}$$
+
+## Polynomial Functions
+
+### Factoring
+
+**Sum of cubes:** $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$
+
+**Difference of cubes:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$
+
+### Polynomial Division
+
+Use synthetic or long division to factor higher-degree polynomials.
+
+## Rational Functions
+
+$$f(x) = \frac{P(x)}{Q(x)}$$
+
+- **Vertical asymptote:** where $Q(x) = 0$ (and not cancelled)
+- **Horizontal asymptote:** depends on degree ratio
+- **Hole:** where common factor cancels
+
+## Sequences and Series
+
+### Arithmetic Sequence
+
+$$a_n = a_1 + (n-1)d$$
+
+Sum: $S_n = \frac{n}{2}(a_1 + a_n)$
+
+### Geometric Sequence
+
+$$a_n = a_1 \cdot r^{n-1}$$
+
+Sum: $S_n = a_1 \cdot \frac{1 - r^n}{1 - r}$
+
+**Infinite sum** ($|r| < 1$): $S_\infty = \frac{a_1}{1 - r}$
+
+### Summation Notation
+
+$$\sum_{k=1}^{n} k = \frac{n(n+1)}{2}$$
+$$\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}$$
+
+---
+
+## Practice Problems
+
+1. Solve: $3^{x+1} = 27$
+2. Simplify: $\log_3 27 + \log_3 9 - \log_3 81$
+3. Solve: $\ln x + \ln(x-1) = \ln 6$
+4. Find the sum: $\sum_{k=1}^{10} (2k + 3)$
+5. Find infinite sum: $4 + 2 + 1 + \frac{1}{2} + \cdots$

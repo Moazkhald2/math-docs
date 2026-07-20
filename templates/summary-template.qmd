@@ -1,0 +1,86 @@
+---
+title: "Trigonometry - One Page Summary"
+type: summary
+level: high
+grade: 11
+format:
+  html:
+    toc: false
+    number-sections: false
+---
+
+## Right Triangle Definitions
+
+$$\begin{aligned}
+\sin \theta &= \frac{\text{opposite}}{\text{hypotenuse}} \\
+\cos \theta &= \frac{\text{adjacent}}{\text{hypotenuse}} \\
+\tan \theta &= \frac{\text{opposite}}{\text{adjacent}} = \frac{\sin \theta}{\cos \theta}
+\end{aligned}$$
+
+$$\csc \theta = \frac{1}{\sin \theta}, \quad 
+\sec \theta = \frac{1}{\cos \theta}, \quad 
+\cot \theta = \frac{1}{\tan \theta}$$
+
+---
+
+## Unit Circle
+
+$$\sin^2 \theta + \cos^2 \theta = 1$$
+
+$$1 + \tan^2 \theta = \sec^2 \theta$$
+
+$$1 + \cot^2 \theta = \csc^2 \theta$$
+
+---
+
+## Key Values
+
+| $\theta$ | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
+|----------|-----|-----------------|-----------------|-----------------|-----------------|
+| $\sin$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ |
+| $\cos$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ |
+| $\tan$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | undefined |
+
+---
+
+## Addition Formulas
+
+$$\begin{aligned}
+\sin(A \pm B) &= \sin A \cos B \pm \cos A \sin B \\
+\cos(A \pm B) &= \cos A \cos B \mp \sin A \sin B \\
+\tan(A \pm B) &= \frac{\tan A \pm \tan B}{1 \mp \tan A \tan B}
+\end{aligned}$$
+
+## Double Angle
+
+$$\begin{aligned}
+\sin 2\theta &= 2\sin \theta \cos \theta \\
+\cos 2\theta &= \cos^2 \theta - \sin^2 \theta = 2\cos^2 \theta - 1 = 1 - 2\sin^2 \theta
+\end{aligned}$$
+
+---
+
+## Law of Sines & Cosines
+
+**Law of Sines:**
+$$\frac{\sin A}{a} = \frac{\sin B}{b} = \frac{\sin C}{c}$$
+
+**Law of Cosines:**
+$$c^2 = a^2 + b^2 - 2ab\cos C$$
+
+---
+
+## Graphs
+
+- $y = \sin x$: amplitude $1$, period $2\pi$, range $[-1,1]$
+- $y = \cos x$: amplitude $1$, period $2\pi$, range $[-1,1]$
+- $y = \tan x$: period $\pi$, vertical asymptotes at $\frac{\pi}{2} + n\pi$
+
+---
+
+::: {.callout-warning}
+## Watch Out!
+- Radians vs degrees — always check mode
+- $\sin^{-1} x$ is inverse, not $\frac{1}{\sin x}$
+- $\tan \theta$ undefined at $\theta = \frac{\pi}{2} + n\pi$
+:::

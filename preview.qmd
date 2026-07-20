@@ -1,0 +1,82 @@
+---
+title: "Math Docs — System Preview"
+format: html
+toc: false
+number-sections: false
+---
+
+## CeTZ Diagrams (Typst PDF)
+
+| File | Size | Contents |
+|------|------|----------|
+| [`examples/cetz-showcase.pdf`](examples/cetz-showcase.pdf) | 51.8 KB | 8 diagram types |
+| [`examples/example-cetz-diagrams.pdf`](examples/example-cetz-diagrams.pdf) | 43.6 KB | 6 diagram types |
+| [`examples/example-exam.pdf`](examples/example-exam.pdf) | 54.6 KB | Typst exam template |
+| [`examples/example-lesson.pdf`](examples/example-lesson.pdf) | 64.7 KB | Lesson plan template |
+| [`examples/example-worksheet.pdf`](examples/example-worksheet.pdf) | 50.3 KB | Worksheet template |
+
+All compile via `typst compile <file> --root .` or `.\build.ps1 -Typst`.
+
+---
+
+## Penrose Diagram (SVG)
+
+![Penrose Venn Diagram](diagrams/penrose/venn.svg)
+
+Compiles via `node diagrams/penrose/compile.mjs` — constraint solver produces unique layout each run.
+
+---
+
+## Exam-Canvas (Interactive)
+
+**Built at**: `exams/exam-canvas/dist/index.html` (open in browser)
+
+- 10-question algebra exam
+- Self-grading
+- PWA installable
+- Build: `cd exams/exam-canvas; npm run build`
+
+---
+
+## Mindmap Demo
+
+```mindmap
+# Grade Levels
+## Primary (3-6)
+- Arithmetic
+- Fractions
+- Basic Geometry
+## Middle (7-9)
+- Algebra
+- Geometry Proofs
+- Statistics
+## High (10-12)
+- Calculus
+- Trigonometry
+- Advanced Algebra
+## College
+- Linear Algebra
+- Calculus II
+- Differential Equations
+```
+
+---
+
+## Content Structure
+
+- **Primary** (`content/primary/`): arithmetic, basic-geometry, fractions
+- **Middle** (`content/middle/`): algebra, geometry-proofs, statistics
+- **High** (`content/high/`): calculus, trigonometry, advanced-algebra
+- **College** (`content/college/`): linear-algebra, calculus-ii, differential-eqs
+- **Interactive**: `content/interactive-exams.qmd`
+
+---
+
+## Build Commands
+
+| Command | What It Builds |
+|---------|---------------|
+| `.\build.ps1 -Typst` | All CeTZ PDFs |
+| `.\build.ps1 -Html` | Quarto site → `_site/` |
+| `.\build.ps1 -All` | Everything |
+| `.\build.ps1 -Clean` | Remove output |

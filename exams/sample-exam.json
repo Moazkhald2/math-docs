@@ -1,0 +1,67 @@
+{
+  "examTitle": "Algebra Fundamentals - Practice Test",
+  "examDescription": "Test your knowledge of basic algebra concepts. Each question has one correct answer.",
+  "examTime": 30,
+  "questions": [
+    {
+      "question": "Solve for <i>x</i>: 3x + 7 = 22",
+      "options": ["x = 3", "x = 5", "x = 7", "x = 15"],
+      "correctAnswer": 1,
+      "explanation": "3x + 7 = 22 → 3x = 15 → x = 5"
+    },
+    {
+      "question": "What is the slope of the line y = -2x + 5?",
+      "options": ["m = 2", "m = -2", "m = 5", "m = ½"],
+      "correctAnswer": 1,
+      "explanation": "In y = mx + b, the coefficient of x is the slope. Here m = -2."
+    },
+    {
+      "question": "Which is the solution to 2(x − 3) = 10?",
+      "options": ["x = 2", "x = 5", "x = 8", "x = 13"],
+      "correctAnswer": 2,
+      "explanation": "2(x − 3) = 10 → 2x − 6 = 10 → 2x = 16 → x = 8"
+    },
+    {
+      "question": "The equation of a line passing through (0, 4) with slope 3 is:",
+      "options": ["y = 3x + 4", "y = 4x + 3", "y = 3x − 4", "y = −3x + 4"],
+      "correctAnswer": 0,
+      "explanation": "Using y = mx + b: m = 3, substitute (0,4): 4 = 3(0) + b → b = 4"
+    },
+    {
+      "question": "Solve the system: x + y = 7, x − y = 1",
+      "options": ["(3, 4)", "(4, 3)", "(5, 2)", "(2, 5)"],
+      "correctAnswer": 1,
+      "explanation": "Adding: 2x = 8 → x = 4. Then 4 + y = 7 → y = 3"
+    },
+    {
+      "question": "Factor: x² − 5x + 6",
+      "options": ["(x − 2)(x − 3)", "(x + 2)(x + 3)", "(x − 1)(x − 6)", "(x + 1)(x − 6)"],
+      "correctAnswer": 0,
+      "explanation": "x² − 5x + 6 = (x − 2)(x − 3) because (−2)(−3) = 6 and (−2) + (−3) = −5"
+    },
+    {
+      "question": "What is the value of √25 + √9?",
+      "options": ["6", "8", "5 + 3 = 8", "√34"],
+      "correctAnswer": 2,
+      "explanation": "√25 = 5 and √9 = 3, so 5 + 3 = 8"
+    },
+    {
+      "question": "Simplify: (x²)³",
+      "options": ["x⁵", "x⁶", "x⁸", "x⁹"],
+      "correctAnswer": 1,
+      "explanation": "When raising a power to a power, multiply exponents: (x²)³ = x⁶"
+    },
+    {
+      "question": "The perimeter of a rectangle is 40 cm. The length is 4 cm more than twice the width. What is the width?",
+      "options": ["16/3 cm", "12/3 cm", "20/3 cm", "8 cm"],
+      "correctAnswer": 0,
+      "explanation": "Let w = width: 40 = 2(2w + 4 + w) → 40 = 6w + 8 → 32 = 6w → w = 16/3"
+    },
+    {
+      "question": "What is the discriminant of x² + 2x + 5 = 0?",
+      "options": ["−16", "−4", "4", "16"],
+      "correctAnswer": 0,
+      "explanation": "D = b² − 4ac = 4 − 4(1)(5) = 4 − 20 = −16 → two complex roots"
+    }
+  ]
+}

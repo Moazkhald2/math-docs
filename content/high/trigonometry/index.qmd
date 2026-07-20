@@ -1,0 +1,78 @@
+---
+title: "Trigonometry"
+type: lesson
+level: high
+grade: 11
+prerequisites: Algebra, Geometry
+---
+
+## Right Triangle Trigonometry
+
+For a right triangle with angle $\theta$:
+
+$$\begin{aligned}
+\sin \theta &= \frac{\text{opposite}}{\text{hypotenuse}} \\
+\cos \theta &= \frac{\text{adjacent}}{\text{hypotenuse}} \\
+\tan \theta &= \frac{\text{opposite}}{\text{adjacent}}
+\end{aligned}$$
+
+**Reciprocal functions:**
+$$\csc \theta = \frac{1}{\sin \theta}, \quad 
+\sec \theta = \frac{1}{\cos \theta}, \quad 
+\cot \theta = \frac{1}{\tan \theta}$$
+
+## Unit Circle Definition
+
+For any angle $\theta$ with point $(x, y)$ on the unit circle:
+$$\sin \theta = y, \quad \cos \theta = x, \quad \tan \theta = \frac{y}{x}$$
+
+### Key Angles
+
+| $\theta$ | $0^\circ$ | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ |
+|----------|-----------|------------|------------|------------|------------|
+| $\sin \theta$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ |
+| $\cos \theta$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ |
+| $\tan \theta$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | undef |
+
+## Pythagorean Identities
+
+$$\sin^2 \theta + \cos^2 \theta = 1$$
+$$1 + \tan^2 \theta = \sec^2 \theta$$
+$$1 + \cot^2 \theta = \csc^2 \theta$$
+
+## Addition and Double Angle Formulas
+
+$$\begin{aligned}
+\sin(A \pm B) &= \sin A \cos B \pm \cos A \sin B \\
+\cos(A \pm B) &= \cos A \cos B \mp \sin A \sin B \\
+\sin 2\theta &= 2\sin \theta \cos \theta \\
+\cos 2\theta &= \cos^2 \theta - \sin^2 \theta = 2\cos^2 \theta - 1 = 1 - 2\sin^2 \theta
+\end{aligned}$$
+
+## Law of Sines and Cosines
+
+For any triangle with sides $a, b, c$ and opposite angles $A, B, C$:
+
+**Law of Sines:**
+$$\frac{\sin A}{a} = \frac{\sin B}{b} = \frac{\sin C}{c}$$
+
+**Law of Cosines:**
+$$c^2 = a^2 + b^2 - 2ab \cos C$$
+
+## Graphs of Trigonometric Functions
+
+$$y = A \sin(Bx + C) + D$$
+- Amplitude: $|A|$
+- Period: $\frac{2\pi}{|B|}$
+- Phase shift: $-\frac{C}{B}$
+- Vertical shift: $D$
+
+---
+
+## Practice Problems
+
+1. If $\sin \theta = \frac{3}{5}$, find $\cos \theta$ and $\tan \theta$.
+2. Simplify: $\cos^2 x - \sin^2 x$
+3. Solve: $2\cos x + 1 = 0$ for $0 \le x \le 2\pi$
+4. In a triangle, $a = 8$, $b = 6$, $C = 60^\circ$. Find $c$.
+5. Prove: $\frac{\sin x}{1 - \cos x} = \csc x + \cot x$

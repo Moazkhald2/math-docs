@@ -1,0 +1,71 @@
+---
+title: "Math Documentation System"
+subtitle: "Comprehensive Math Resources from Grade 3 to College"
+date: "2026"
+site: book
+---
+
+## Overview
+
+Welcome to the Math Documentation System — a comprehensive resource covering mathematics from **Grade 3** through **College** level. This system provides:
+
+- **Full Lessons** with detailed explanations and worked examples
+- **Exam Papers** with answer keys
+- **Revision Sheets** for quick formula reference
+- **One-Page Summaries** for last-minute review
+- **Mindmaps** showing concept relationships
+- **Worksheets** with practice problems
+
+## Quick Navigation
+
+### Primary (Grade 3-6)
+- **Arithmetic** — Addition, subtraction, multiplication, division
+- **Fractions** — Proper/improper fractions, decimals, percentages
+- **Basic Geometry** — Shapes, area, perimeter, volume
+
+### Middle School (Grade 7-9)
+- **Algebra** — Linear equations, inequalities, functions
+- **Geometry Proofs** — Angles, triangles, circles, proofs
+- **Statistics** — Mean, median, mode, probability
+
+### High School (Grade 10-12)
+- **Calculus** — Limits, derivatives, integrals
+- **Trigonometry** — Sin, cos, tan, identities, equations
+- **Advanced Algebra** — Polynomials, exponentials, logarithms
+
+### College Level
+- **Linear Algebra** — Vectors, matrices, eigenvalues
+- **Calculus II** — Integration techniques, series
+- **Differential Equations** — ODEs, PDEs, applications
+
+## Document Types
+
+Each topic is available in these formats:
+
+| Type | Description | Best For |
+|------|-------------|----------|
+| **Lesson** | Full explanation with examples | Learning new material |
+| **Exam** | Timed test with answer key | Assessment |
+| **Revision** | Formula grid, key concepts | Quick reference |
+| **Summary** | One-page condensed overview | Last-minute review |
+| **Mindmap** | Visual concept relationships | Understanding connections |
+| **Worksheet** | Practice problems | Skill reinforcement |
+
+## Example
+
+Here is a sample of what the math rendering looks like:
+
+$$ \int_{0}^{\infty} e^{-x^2} \, dx = \frac{\sqrt{\pi}}{2} $$
+
+$$ \frac{d}{dx} \left( \int_{a}^{x} f(t) \, dt \right) = f(x) $$
+
+## How to Use This System
+
+1. **Browse** by grade level and topic
+2. **Download** as PDF or view as HTML
+3. **Generate** custom worksheets using the templates
+4. **Create** new content by adding `.qmd` files
+
+---
+
+*Built with Quarto + KaTeX + TikZJax + markmap*

@@ -1,0 +1,23 @@
+{
+  "name": "math-docs",
+  "version": "1.0.0",
+  "description": "Math documentation system for Grade 3-12 and college level",
+  "scripts": {
+    "dev": "quarto preview",
+    "build": "quarto render",
+    "build:html": "quarto render --to html",
+    "build:pdf": "quarto render --to pdf",
+    "build:all": "quarto render --to all"
+  },
+  "devDependencies": {
+    "@penrose/roger": "^3.3.0"
+  },
+  "keywords": [
+    "math",
+    "latex",
+    "quarto",
+    "education",
+    "documentation"
+  ],
+  "license": "MIT"
+}

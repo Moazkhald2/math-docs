@@ -1,0 +1,21 @@
+# Build output
+_site/
+_book/
+_html/
+_pdf/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Quarto
+/.quarto/
+
+**/*.quarto_ipynb

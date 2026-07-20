@@ -1,0 +1,84 @@
+---
+title: "Calculus II"
+type: lesson
+level: college
+grade: 12+
+prerequisites: Calculus I
+---
+
+## Integration by Parts
+
+$$\int u\,dv = uv - \int v\,du$$
+
+**Example:** $\int x e^x \, dx$
+
+Let $u = x$, $dv = e^x\,dx$. Then $du = dx$, $v = e^x$:
+
+$$\int x e^x \, dx = x e^x - \int e^x \, dx = x e^x - e^x + C$$
+
+## Trigonometric Integrals
+
+$$\begin{aligned}
+\int \sin^2 x \, dx &= \frac{x}{2} - \frac{\sin 2x}{4} + C \\
+\int \cos^2 x \, dx &= \frac{x}{2} + \frac{\sin 2x}{4} + C \\
+\int \tan x \, dx &= \ln|\sec x| + C \\
+\int \sec x \, dx &= \ln|\sec x + \tan x| + C
+\end{aligned}$$
+
+## Partial Fractions
+
+Decompose $\frac{P(x)}{Q(x)}$ into simpler fractions:
+
+$$\frac{2x+3}{(x-1)(x+2)} = \frac{A}{x-1} + \frac{B}{x+2}$$
+
+Solve: $2x+3 = A(x+2) + B(x-1)$ \
+Let $x = 1$: $5 = 3A \implies A = \frac{5}{3}$ \
+Let $x = -2$: $-1 = -3B \implies B = \frac{1}{3}$
+
+## Improper Integrals
+
+When integrand or limits are unbounded:
+
+$$\int_1^\infty \frac{1}{x^p} \, dx$$
+
+- Converges if $p > 1$
+- Diverges if $p \le 1$
+
+## Sequences and Series
+
+### Convergence Tests
+
+| Test | Condition | Conclusion |
+|------|-----------|------------|
+| Divergence | $\lim a_n \neq 0$ | $\sum a_n$ diverges |
+| Ratio | $\lim \|\frac{a_{n+1}}{a_n}\| < 1$ | Converges absolutely |
+| Root | $\lim \sqrt[n]{\|a_n\|} < 1$ | Converges absolutely |
+| Integral | $\int f(x)\,dx$ converges | $\sum f(n)$ converges |
+
+### Power Series
+
+$$\sum_{n=0}^\infty c_n (x - a)^n$$
+
+Radius of convergence $R$ found via ratio test.
+
+### Taylor and Maclaurin Series
+
+$$f(x) = \sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!}(x-a)^n$$
+
+At $a = 0$ (Maclaurin):
+
+$$\begin{aligned}
+e^x &= \sum_{n=0}^\infty \frac{x^n}{n!} = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots \\
+\sin x &= \sum_{n=0}^\infty \frac{(-1)^n x^{2n+1}}{(2n+1)!} = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots \\
+\cos x &= \sum_{n=0}^\infty \frac{(-1)^n x^{2n}}{(2n)!} = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots
+\end{aligned}$$
+
+---
+
+## Practice Problems
+
+1. $\int x \sin x \, dx$ (integration by parts)
+2. $\int_0^1 \frac{x}{x^2 + 3x + 2} \, dx$ (partial fractions)
+3. Does $\sum_{n=1}^\infty \frac{1}{n^2}$ converge or diverge?
+4. Find Taylor series for $f(x) = \ln(1+x)$ up to $x^3$ term.
+5. $\int_1^\infty \frac{1}{x^{2}} \, dx$ — converge or diverge?

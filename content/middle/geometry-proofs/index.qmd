@@ -1,0 +1,93 @@
+---
+title: "Geometry and Proofs"
+type: lesson
+level: middle
+grade: 9
+---
+
+## Angle Relationships
+
+### Types of Angles
+
+- **Complementary:** sum to $90^\circ$
+- **Supplementary:** sum to $180^\circ$
+- **Vertical angles:** opposite angles are equal
+- **Adjacent angles:** share a vertex and side
+
+### Parallel Lines
+
+When a transversal crosses parallel lines:
+- Corresponding angles are equal
+- Alternate interior angles are equal
+- Same-side interior angles sum to $180^\circ$
+
+## Triangle Theorems
+
+### Sum of Angles
+
+The angles of a triangle sum to $180^\circ$:
+
+$$\angle A + \angle B + \angle C = 180^\circ$$
+
+**Example:** If two angles are $50^\circ$ and $70^\circ$, the third is:
+
+$$180^\circ - 50^\circ - 70^\circ = 60^\circ$$
+
+### Pythagorean Theorem
+
+For a right triangle with legs $a, b$ and hypotenuse $c$:
+
+$$a^2 + b^2 = c^2$$
+
+**Example:** Find the hypotenuse of a triangle with legs $3$ and $4$:
+
+$$c^2 = 3^2 + 4^2 = 9 + 16 = 25 \implies c = 5$$
+
+## Coordinate Geometry
+
+### Distance Formula
+
+The distance between $(x_1, y_1)$ and $(x_2, y_2)$:
+
+$$d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$
+
+**Example:** Distance between $(1, 2)$ and $(4, 6)$:
+
+$$d = \sqrt{(4-1)^2 + (6-2)^2} = \sqrt{9 + 16} = 5$$
+
+### Midpoint Formula
+
+$$M = \left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$$
+
+## Circle Properties
+
+| Property | Formula |
+|----------|---------|
+| Circumference | $C = 2\pi r$ |
+| Area | $A = \pi r^2$ |
+| Arc length | $s = r\theta$ ($\theta$ in radians) |
+
+---
+
+## Introduction to Proofs
+
+Two-column proof example:
+
+**Prove:** Vertical angles $\angle 1$ and $\angle 3$ are equal.
+
+| Statement | Reason |
+|-----------|--------|
+| $\angle 1 + \angle 2 = 180^\circ$ | Linear pair |
+| $\angle 3 + \angle 2 = 180^\circ$ | Linear pair |
+| $\angle 1 + \angle 2 = \angle 3 + \angle 2$ | Substitution |
+| $\angle 1 = \angle 3$ | Subtract $\angle 2$ |
+
+---
+
+## Practice Problems
+
+1. Two angles of a triangle are $35^\circ$ and $85^\circ$. Find the third.
+2. A right triangle has legs $6$ and $8$. Find the hypotenuse.
+3. Find the distance between $(0, 0)$ and $(5, 12)$.
+4. A circle has radius $7$. Find its circumference. ($\pi \approx 3.14$)
+5. Prove: In an isosceles triangle, base angles are equal.

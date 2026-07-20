@@ -1,0 +1,138 @@
+---
+title: "Chapter 2 Test: Linear Equations"
+type: exam
+level: middle
+grade: 8
+duration: 45 minutes
+total-points: 50
+format:
+  html:
+    toc: false
+    number-sections: false
+---
+
+::: {.exam-header}
+## Exam: {title}
+
+| Detail | Info |
+|--------|------|
+| **Grade Level** | Grade {grade} |
+| **Duration** | {duration} |
+| **Total Points** | {total-points} |
+| **Calculator** | Not permitted |
+:::
+
+**Instructions:** Answer all questions. Show your work for full credit.
+
+---
+
+## Section A: Multiple Choice (20 points)
+
+**Question 1** (4 points)
+
+Solve for $x$: $3x + 7 = 22$
+
+A) $x = 3$ \
+B) $x = 5$ \
+C) $x = 7$ \
+D) $x = 15$
+
+**Question 2** (4 points)
+
+What is the slope of the line $y = -2x + 5$?
+
+A) $m = 2$ \
+B) $m = -2$ \
+C) $m = 5$ \
+D) $m = \frac{1}{2}$
+
+**Question 3** (4 points)
+
+Which is the solution to $2(x - 3) = 10$?
+
+A) $x = 2$ \
+B) $x = 5$ \
+C) $x = 8$ \
+D) $x = 13$
+
+**Question 4** (4 points)
+
+The equation of a line passing through $(0, 4)$ with slope $3$ is:
+
+A) $y = 3x + 4$ \
+B) $y = 4x + 3$ \
+C) $y = 3x - 4$ \
+D) $y = -3x + 4$
+
+**Question 5** (4 points)
+
+Solve the system: 
+$$
+\begin{cases}
+x + y = 7 \\
+x - y = 1
+\end{cases}
+$$
+
+A) $(3, 4)$ \
+B) $(4, 3)$ \
+C) $(5, 2)$ \
+D) $(2, 5)$
+
+---
+
+## Section B: Free Response (20 points)
+
+**Question 6** (6 points)
+
+Solve and graph the inequality on a number line:
+
+$$2x - 5 \leq 7$$
+
+::: {.exam-answer-space}
+:::
+
+**Question 7** (7 points)
+
+Find the equation of a line passing through $(2, 5)$ and $(4, 9)$. Write your answer in slope-intercept form $y = mx + b$.
+
+::: {.exam-answer-space}
+:::
+
+**Question 8** (7 points)
+
+The perimeter of a rectangle is $40$ cm. The length is $4$ cm more than twice the width. Find the dimensions.
+
+::: {.exam-answer-space}
+:::
+
+---
+
+## Section C: Challenge (10 points)
+
+**Question 9** (10 points)
+
+Solve for $x$:
+
+$$ \frac{3x - 2}{4} - \frac{x + 1}{3} = 2 $$
+
+Show all steps clearly.
+
+::: {.exam-answer-space}
+:::
+
+---
+
+::: {.callout-warning}
+## Answer Key (For Instructor Use Only)
+
+1. B) $x = 5$ \
+2. B) $m = -2$ \
+3. C) $x = 8$ \
+4. A) $y = 3x + 4$ \
+5. B) $(4, 3)$ \
+6. $x \leq 6$ \
+7. $y = 2x + 1$ \
+8. $w = \frac{16}{3}$ cm, $l = \frac{44}{3}$ cm \
+9. $x = 10$
+:::

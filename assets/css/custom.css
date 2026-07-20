@@ -1,0 +1,438 @@
+/* Math Documentation System - Custom CSS */
+/* Adaptive themes for different grade levels */
+
+/* ============================================
+   BASE STYLES (All levels)
+   ============================================ */
+
+:root {
+  /* Typography */
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-math: 'KaTeX_Main', 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+}
+
+/* Dark mode support */
+[data-theme="dark"] {
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #16213e;
+  --bg-tertiary: #0f3460;
+  --text-primary: #e6e6e6;
+  --text-secondary: #a0a0a0;
+  --text-muted: #6c757d;
+  --border-color: #404040;
+  --accent-primary: #4cc9f0;
+  --accent-secondary: #7209b7;
+  --success: #06d6a0;
+  --warning: #ffd166;
+  --danger: #ef476f;
+}
+
+/* ============================================
+   PRIMARY LEVEL (Grade 3-6)
+   Colorful, engaging, playful design
+   ============================================ */
+
+.theme-primary {
+  --bg-primary: #fff9f0;
+  --bg-secondary: #fff3e0;
+  --bg-tertiary: #ffe0b2;
+  --text-primary: #333333;
+  --text-secondary: #555555;
+  --text-muted: #888888;
+  --border-color: #ffcc80;
+  --accent-primary: #ff9800;
+  --accent-secondary: #e91e63;
+  --success: #4caf50;
+  --warning: #ffeb3b;
+  --danger: #f44336;
+  
+  /* Playful elements */
+  --heading-color: #e65100;
+  --link-color: #1565c0;
+  --code-bg: #fce4ec;
+}
+
+.theme-primary .callout-note {
+  border-left-color: #2196f3;
+  background-color: #e3f2fd;
+}
+
+.theme-primary .callout-tip {
+  border-left-color: #4caf50;
+  background-color: #e8f5e9;
+}
+
+.theme-primary .callout-warning {
+  border-left-color: #ff9800;
+  background-color: #fff3e0;
+}
+
+.theme-primary .callout-caution {
+  border-left-color: #f44336;
+  background-color: #ffebee;
+}
+
+/* ============================================
+   MIDDLE SCHOOL LEVEL (Grade 7-9)
+   Clean, organized, slightly more formal
+   ============================================ */
+
+.theme-middle {
+  --bg-primary: #f8f9fa;
+  --bg-secondary: #e9ecef;
+  --bg-tertiary: #dee2e6;
+  --text-primary: #212529;
+  --text-secondary: #495057;
+  --text-muted: #6c757d;
+  --border-color: #adb5bd;
+  --accent-primary: #007bff;
+  --accent-secondary: #6f42c1;
+  --success: #28a745;
+  --warning: #ffc107;
+  --danger: #dc3545;
+  
+  /* Structured elements */
+  --heading-color: #343a40;
+  --link-color: #0056b3;
+  --code-bg: #f1f3f5;
+}
+
+.theme-middle .callout-note {
+  border-left-color: #17a2b8;
+  background-color: #d1ecf1;
+}
+
+.theme-middle .callout-tip {
+  border-left-color: #28a745;
+  background-color: #d4edda;
+}
+
+.theme-middle .callout-warning {
+  border-left-color: #ffc107;
+  background-color: #fff3cd;
+}
+
+.theme-middle .callout-caution {
+  border-left-color: #dc3545;
+  background-color: #f8d7da;
+}
+
+/* ============================================
+   HIGH SCHOOL LEVEL (Grade 10-12)
+   Professional, academic, clean
+   ============================================ */
+
+.theme-high {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #e9ecef;
+  --text-primary: #212529;
+  --text-secondary: #495057;
+  --text-muted: #6c757d;
+  --border-color: #dee2e6;
+  --accent-primary: #6c5ce7;
+  --accent-secondary: #00b894;
+  --success: #00b894;
+  --warning: #fdcb6e;
+  --danger: #d63031;
+  
+  /* Academic elements */
+  --heading-color: #2d3436;
+  --link-color: #6c5ce7;
+  --code-bg: #dfe6e9;
+}
+
+.theme-high .callout-note {
+  border-left-color: #6c5ce7;
+  background-color: #f0f0ff;
+}
+
+.theme-high .callout-tip {
+  border-left-color: #00b894;
+  background-color: #f0fff4;
+}
+
+.theme-high .callout-warning {
+  border-left-color: #fdcb6e;
+  background-color: #fffbf0;
+}
+
+.theme-high .callout-caution {
+  border-left-color: #d63031;
+  background-color: #fff0f0;
+}
+
+/* ============================================
+   COLLEGE LEVEL
+   Minimal, professional, publication-ready
+   ============================================ */
+
+.theme-college {
+  --bg-primary: #ffffff;
+  --bg-secondary: #fafafa;
+  --bg-tertiary: #f5f5f5;
+  --text-primary: #1a1a1a;
+  --text-secondary: #424242;
+  --text-muted: #757575;
+  --border-color: #e0e0e0;
+  --accent-primary: #1a237e;
+  --accent-secondary: #00695c;
+  --success: #2e7d32;
+  --warning: #f57f17;
+  --danger: #c62828;
+  
+  /* Publication elements */
+  --heading-color: #1a1a1a;
+  --link-color: #1a237e;
+  --code-bg: #f5f5f5;
+}
+
+.theme-college .callout-note {
+  border-left-color: #1a237e;
+  background-color: #f5f5ff;
+}
+
+.theme-college .callout-tip {
+  border-left-color: #2e7d32;
+  background-color: #f5fff5;
+}
+
+.theme-college .callout-warning {
+  border-left-color: #f57f17;
+  background-color: #fffff5;
+}
+
+.theme-college .callout-caution {
+  border-left-color: #c62828;
+  background-color: #fff5f5;
+}
+
+/* ============================================
+   COMMON COMPONENTS
+   ============================================ */
+
+/* Math display */
+.math-block {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+  overflow-x: auto;
+}
+
+/* Formula card */
+.formula-card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  margin: var(--spacing-md) 0;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-normal);
+}
+
+.formula-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.formula-card .title {
+  font-weight: 600;
+  color: var(--heading-color);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Geometry figure container */
+.geometry-figure {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+  text-align: center;
+}
+
+.geometry-figure svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Exam styles */
+.exam-header {
+  background: var(--bg-secondary);
+  border-bottom: 2px solid var(--accent-primary);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.exam-question {
+  background: var(--bg-primary);
+  border-left: 4px solid var(--accent-primary);
+  padding: var(--spacing-md);
+  margin: var(--spacing-md) 0;
+}
+
+.exam-answer-space {
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  min-height: 100px;
+  margin: var(--spacing-sm) 0;
+  background: var(--bg-secondary);
+}
+
+/* Revision sheet styles */
+.revision-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+}
+
+.revision-card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+}
+
+.revision-card h3 {
+  color: var(--accent-primary);
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Summary styles */
+.summary-section {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  margin: var(--spacing-md) 0;
+}
+
+.summary-key-point {
+  background: var(--bg-primary);
+  border-left: 4px solid var(--accent-primary);
+  padding: var(--spacing-sm) var(--spacing-md);
+  margin: var(--spacing-sm) 0;
+}
+
+/* Worksheet styles */
+.worksheet-problem {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin: var(--spacing-sm) 0;
+}
+
+.worksheet-hint {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+/* Mindmap container */
+.mindmap-container {
+  width: 100%;
+  height: 500px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin: var(--spacing-lg) 0;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  body {
+    font-size: 10pt;
+    line-height: 1.4;
+  }
+  
+  .callout {
+    break-inside: avoid;
+  }
+  
+  .formula-card {
+    break-inside: avoid;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .revision-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .mindmap-container {
+    height: 300px;
+  }
+}
+
+/* KaTeX overrides for better integration */
+.katex-display {
+  margin: var(--spacing-lg) 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.katex {
+  font-size: 1.1em;
+}
+
+/* TikZ container */
+.tikz-container {
+  text-align: center;
+  margin: var(--spacing-lg) 0;
+  overflow-x: auto;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

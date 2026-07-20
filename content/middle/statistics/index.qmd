@@ -1,0 +1,88 @@
+---
+title: "Statistics and Probability"
+type: lesson
+level: middle
+grade: 8
+---
+
+## Measures of Central Tendency
+
+### Mean (Average)
+
+$$\bar{x} = \frac{\sum_{i=1}^{n} x_i}{n}$$
+
+**Example:** Data set: $4, 7, 9, 10, 5$
+
+$$\bar{x} = \frac{4 + 7 + 9 + 10 + 5}{5} = \frac{35}{5} = 7$$
+
+### Median
+
+The middle value when data is sorted:
+
+$4, 5, 7, 9, 10 \implies \text{median} = 7$
+
+If even count: average of two middle values
+
+$4, 5, 7, 9 \implies \text{median} = \frac{5 + 7}{2} = 6$
+
+### Mode
+
+The most frequent value:
+
+$4, 4, 5, 7, 9 \implies \text{mode} = 4$
+
+### Range
+
+$$\text{range} = \text{max} - \text{min} = 10 - 4 = 6$$
+
+## Probability
+
+Probability of an event:
+
+$$P(A) = \frac{\text{favorable outcomes}}{\text{total outcomes}}$$
+
+**Example:** Rolling a fair die:
+- $P(\text{rolling a 3}) = \frac{1}{6}$
+- $P(\text{rolling an even number}) = \frac{3}{6} = \frac{1}{2}$
+
+### Probability Range
+
+$$0 \le P(A) \le 1$$
+
+- $P(A) = 0$: impossible
+- $P(A) = 1$: certain
+
+### Compound Events
+
+**Independent events** — multiply probabilities:
+
+$$P(A \cap B) = P(A) \times P(B)$$
+
+**Example:** Tossing 2 heads in a row:
+
+$$P(\text{HH}) = \frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$$
+
+## Data Displays
+
+| Display | Best For |
+|---------|----------|
+| Bar graph | Categories comparison |
+| Line graph | Trends over time |
+| Pie chart | Parts of a whole |
+| Histogram | Distribution of data |
+
+---
+
+## Practice Problems
+
+1. Find mean, median, mode of: $6, 8, 3, 8, 5, 7, 4$
+2. A bag has 3 red, 2 blue, and 5 green marbles. Find $P(\text{red})$.
+3. What's the probability of rolling a sum of 7 with two dice?
+4. A spinner has 4 equal sections numbered 1-4. What's $P(\text{odd})$?
+
+::: {.callout-tip}
+## Key Formulas
+- Mean: $\bar{x} = \frac{\sum x_i}{n}$
+- Range: $\max - \min$
+- Probability: $\frac{\text{favorable}}{\text{total}}$
+:::
