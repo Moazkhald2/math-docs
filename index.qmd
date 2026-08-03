@@ -1,7 +1,20 @@
 ---
 title: "Math Documentation System"
 subtitle: "Comprehensive Math Resources from Grade 3 to College"
+author: "Mr Moaz Khaled"
 date: "2026"
+tags: [math, documentation, education, quarto]
+learning_objectives:
+  - Browse math resources by grade level and topic
+  - Access lessons, exams, revision sheets, and summaries
+  - Generate custom worksheets using templates
+  - Build interactive practice exams
+concepts: [math, education, quarto, tikz, katex, mindmap]
+related_topics:
+  - content/primary/arithmetic/index.qmd
+  - content/middle/algebra/index.qmd
+  - content/high/calculus/index.qmd
+  - content/college/linear-algebra/index.qmd
 site: book
 ---
 

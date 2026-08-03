@@ -3,30 +3,65 @@ title: "Advanced Algebra"
 type: lesson
 level: high
 grade: 11
+difficulty: 3
+estimated_time: 35min
+tags: [algebra, exponential, logarithmic, polynomial, rational, sequences, series, grade-11]
 prerequisites: Algebra I, Geometry
+learning_objectives:
+  - Graph and solve exponential and logarithmic equations
+  - Apply logarithm properties to simplify expressions
+  - Factor and divide polynomials
+  - Analyze rational functions and their asymptotes
+  - Work with arithmetic and geometric sequences and series
+concepts: [exponential-function, logarithm, natural-log, polynomial, rational-function, asymptote, arithmetic-sequence, geometric-sequence, summation]
+related_topics:
+  - content/middle/algebra/index.qmd
+  - content/high/calculus/index.qmd
+  - content/college/calculus-ii/index.qmd
+---
+
+## Learning Objectives
+
+By the end of this lesson, you will be able to:
+1. Graph and solve exponential and logarithmic equations
+2. Apply logarithm properties to simplify expressions
+3. Factor and divide polynomials
+4. Analyze rational functions and their asymptotes
+5. Work with arithmetic and geometric sequences and series
+
 ---
 
 ## Exponential Functions
 
+::: {.definition}
 $$f(x) = a \cdot b^x$$
 
 - $a$: initial value
 - $b$: growth ($b > 1$) or decay ($0 < b < 1$) factor
+:::
 
-**Example:** $f(x) = 3 \cdot 2^x$ doubles every unit
+::: {.example}
+$f(x) = 3 \cdot 2^x$ doubles every unit
+:::
+
+---
 
 ## Logarithmic Functions
 
-Inverse of exponential: $\log_b x = y \iff b^y = x$
+::: {.definition}
+**Inverse of exponential:** $\log_b x = y \iff b^y = x$
+:::
 
 ### Properties
 
+::: {.theorem}
 $$\begin{aligned}
 \log_b(xy) &= \log_b x + \log_b y \\
 \log_b\left(\frac{x}{y}\right) &= \log_b x - \log_b y \\
 \log_b(x^n) &= n \log_b x \\
 \log_b b &= 1, \quad \log_b 1 = 0
 \end{aligned}$$
+:::
 
 ### Change of Base
 
@@ -34,64 +69,90 @@ $$\log_b a = \frac{\log_c a}{\log_c b}$$
 
 ### Natural Log
 
+::: {.definition}
 $$\ln x = \log_e x \quad \text{where } e \approx 2.71828$$
 
 $$\ln e = 1, \quad e^{\ln x} = x$$
+:::
+
+---
 
 ## Solving Exponential and Log Equations
 
+::: {.example}
 **Example 1:** Solve $2^x = 16$
 
 $$2^x = 16 \implies 2^x = 2^4 \implies x = 4$$
+:::
 
+::: {.example}
 **Example 2:** Solve $e^{2x} = 5$
 
 $$\ln(e^{2x}) = \ln 5 \implies 2x = \ln 5 \implies x = \frac{\ln 5}{2}$$
+:::
 
+::: {.example}
 **Example 3:** Solve $\log_2 x + \log_2 3 = 5$
 
 $$\log_2(3x) = 5 \implies 3x = 2^5 = 32 \implies x = \frac{32}{3}$$
+:::
+
+---
 
 ## Polynomial Functions
 
 ### Factoring
 
+::: {.property}
 **Sum of cubes:** $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$
 
 **Difference of cubes:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$
+:::
 
 ### Polynomial Division
 
 Use synthetic or long division to factor higher-degree polynomials.
 
+---
+
 ## Rational Functions
 
+::: {.definition}
 $$f(x) = \frac{P(x)}{Q(x)}$$
 
 - **Vertical asymptote:** where $Q(x) = 0$ (and not cancelled)
 - **Horizontal asymptote:** depends on degree ratio
 - **Hole:** where common factor cancels
+:::
+
+---
 
 ## Sequences and Series
 
 ### Arithmetic Sequence
 
+::: {.definition}
 $$a_n = a_1 + (n-1)d$$
 
 Sum: $S_n = \frac{n}{2}(a_1 + a_n)$
+:::
 
 ### Geometric Sequence
 
+::: {.definition}
 $$a_n = a_1 \cdot r^{n-1}$$
 
 Sum: $S_n = a_1 \cdot \frac{1 - r^n}{1 - r}$
 
 **Infinite sum** ($|r| < 1$): $S_\infty = \frac{a_1}{1 - r}$
+:::
 
 ### Summation Notation
 
+::: {.property}
 $$\sum_{k=1}^{n} k = \frac{n(n+1)}{2}$$
 $$\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}$$
+:::
 
 ---
 
@@ -102,3 +163,28 @@ $$\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}$$
 3. Solve: $\ln x + \ln(x-1) = \ln 6$
 4. Find the sum: $\sum_{k=1}^{10} (2k + 3)$
 5. Find infinite sum: $4 + 2 + 1 + \frac{1}{2} + \cdots$
+
+::: {.callout-tip collapse="true"}
+## Answer Key
+1. $x = 2$
+2. $1$
+3. $x = 3$ (reject $x = -2$)
+4. $80$
+5. $S_\infty = \frac{4}{1 - 0.5} = 8$
+:::
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Exponential Function** | A function with a variable in the exponent |
+| **Logarithm** | The inverse of an exponential function |
+| **Natural Logarithm** | Logarithm with base $e \approx 2.71828$ |
+| **Polynomial** | An expression with variables and non-negative integer exponents |
+| **Rational Function** | A ratio of two polynomials |
+| **Asymptote** | A line that a graph approaches but never reaches |
+| **Arithmetic Sequence** | A sequence with constant difference between terms |
+| **Geometric Sequence** | A sequence with constant ratio between terms |
+| **Summation** | The sum of a sequence of numbers |

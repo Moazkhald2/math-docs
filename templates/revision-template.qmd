@@ -3,6 +3,16 @@ title: "Quadratic Equations - Quick Revision"
 type: revision
 level: high
 grade: 10
+difficulty: 3
+estimated_time: 10min
+tags: [revision, quadratic, formulas, grade-10]
+learning_objectives:
+  - Review key quadratic equation concepts quickly
+  - Reference formulas and methods for solving quadratics
+concepts: [quadratic-equation, discriminant, completing-square, vertex-form]
+related_topics:
+  - content/middle/algebra/index.qmd
+  - content/high/advanced-algebra/index.qmd
 format:
   html:
     toc: false
@@ -11,7 +21,7 @@ format:
 
 ## Key Concepts
 
-::: {.callout-note}
+::: {.definition}
 ### Definition
 A **quadratic equation** is an equation of the form $ax^2 + bx + c = 0$, where $a \neq 0$.
 :::
@@ -22,12 +32,14 @@ The graph of $y = ax^2 + bx + c$ is a **parabola** with vertex at $x = -\frac{b}
 
 ## Important Formulas
 
+::: {.property}
 | Formula | Name | When to Use |
 |---------|------|-------------|
 | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ | Quadratic Formula | Any quadratic (works always) |
 | $(x - r_1)(x - r_2) = 0$ | Factored Form | When roots are rational |
 | $(x - h)^2 = k$ | Completing Square | Vertex problems |
 | $D = b^2 - 4ac$ | Discriminant | Check nature of roots |
+:::
 
 ### Discriminant $D$
 
@@ -54,12 +66,14 @@ $$x^2 + 6x - 7 = 0 \implies (x+3)^2 = 16 \implies x+3 = \pm 4 \implies x = 1 \te
 
 ## Vertex Form
 
+::: {.formula}
 $$y = a(x - h)^2 + k$$
 
 - Vertex at $(h, k)$
 - Axis of symmetry: $x = h$
 - If $a > 0$: opens upward (minimum)
 - If $a < 0$: opens downward (maximum)
+:::
 
 ### Converting to Vertex Form
 
@@ -93,3 +107,15 @@ $$\begin{aligned}
 (a-b)^2 &= a^2 - 2ab + b^2 \\
 a^2 - b^2 &= (a-b)(a+b) \\
 \end{aligned}$$
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Quadratic Formula** | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ |
+| **Vertex Form** | $y = a(x-h)^2 + k$ |
+| **Discriminant** | $b^2 - 4ac$ — determines root type |
+| **Factored Form** | $(x - r_1)(x - r_2) = 0$ |
+| **Completing the Square** | Rewriting as a perfect square trinomial |

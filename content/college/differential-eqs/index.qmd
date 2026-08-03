@@ -3,23 +3,53 @@ title: "Differential Equations"
 type: lesson
 level: college
 grade: 12+
+difficulty: 5
+estimated_time: 45min
+tags: [differential-equations, ode, pde, laplace, college]
 prerequisites: Calculus II
+learning_objectives:
+  - Solve separable differential equations
+  - Solve first-order linear equations using integrating factors
+  - Solve second-order homogeneous and non-homogeneous equations
+  - Apply Laplace transforms to solve initial value problems
+concepts: [separable-equation, integrating-factor, characteristic-equation, homogeneous, non-homogeneous, laplace-transform, initial-value-problem]
+related_topics:
+  - content/college/calculus-ii/index.qmd
+  - content/high/calculus/index.qmd
+  - content/college/linear-algebra/index.qmd
+---
+
+## Learning Objectives
+
+By the end of this lesson, you will be able to:
+1. Solve separable differential equations
+2. Solve first-order linear equations using integrating factors
+3. Solve second-order homogeneous and non-homogeneous equations
+4. Apply Laplace transforms to solve initial value problems
+
 ---
 
 ## Separable Equations
 
+::: {.definition}
 $$\frac{dy}{dx} = f(x)g(y)$$
 
 **Method:** Separate variables and integrate:
 
 $$\frac{dy}{g(y)} = f(x)\,dx \implies \int \frac{dy}{g(y)} = \int f(x)\,dx$$
+:::
 
+::: {.example}
 **Example:** $\frac{dy}{dx} = xy$
 
 $$\frac{dy}{y} = x\,dx \implies \ln|y| = \frac{x^2}{2} + C \implies y = Ce^{x^2/2}$$
+:::
+
+---
 
 ## First-Order Linear Equations
 
+::: {.definition}
 $$\frac{dy}{dx} + P(x)y = Q(x)$$
 
 **Method:** Multiply by integrating factor $\mu(x) = e^{\int P\,dx}$:
@@ -27,7 +57,9 @@ $$\frac{dy}{dx} + P(x)y = Q(x)$$
 $$\mu(x)\frac{dy}{dx} + \mu(x)P(x)y = \mu(x)Q(x)$$
 $$\frac{d}{dx}[\mu(x)y] = \mu(x)Q(x)$$
 $$y = \frac{1}{\mu(x)}\int \mu(x)Q(x)\,dx$$
+:::
 
+::: {.example}
 **Example:** $\frac{dy}{dx} + 2y = e^{3x}$
 
 $\mu(x) = e^{\int 2\,dx} = e^{2x}$
@@ -35,45 +67,65 @@ $\mu(x) = e^{\int 2\,dx} = e^{2x}$
 $$\frac{d}{dx}(e^{2x}y) = e^{2x}e^{3x} = e^{5x}$$
 $$e^{2x}y = \frac{1}{5}e^{5x} + C$$
 $$y = \frac{1}{5}e^{3x} + Ce^{-2x}$$
+:::
+
+---
 
 ## Second-Order Homogeneous
 
+::: {.definition}
 $$ay'' + by' + cy = 0$$
 
 Characteristic equation: $ar^2 + br + c = 0$
+:::
 
+::: {.property}
 | Roots | General Solution |
 |-------|-----------------|
 | Distinct real $r_1, r_2$ | $y = C_1 e^{r_1 x} + C_2 e^{r_2 x}$ |
 | Repeated $r$ | $y = (C_1 + C_2 x) e^{rx}$ |
 | Complex $r = \alpha \pm \beta i$ | $y = e^{\alpha x}(C_1 \cos \beta x + C_2 \sin \beta x)$ |
+:::
 
+::: {.example}
 **Example:** $y'' - 3y' + 2y = 0$
 
 $$r^2 - 3r + 2 = 0 \implies (r-1)(r-2) = 0 \implies r = 1, 2$$
 $$y = C_1 e^{x} + C_2 e^{2x}$$
+:::
+
+---
 
 ## Second-Order Non-Homogeneous
 
+::: {.definition}
 $$ay'' + by' + cy = f(x)$$
 
 Solution: $y = y_h + y_p$
 
 - $y_h$: homogeneous solution
 - $y_p$: particular solution (method of undetermined coefficients)
+:::
 
+::: {.example}
 **Example:** $y'' - 3y' + 2y = e^{3x}$
 
 $y_h = C_1 e^{x} + C_2 e^{2x}$ \
 Guess $y_p = Ae^{3x}$: $9A - 9A + 2A = 1 \implies A = \frac{1}{2}$ \
 $y = C_1 e^{x} + C_2 e^{2x} + \frac{1}{2}e^{3x}$
+:::
+
+---
 
 ## Laplace Transforms
 
+::: {.definition}
 $$\mathcal{L}\{f(t)\} = \int_0^\infty e^{-st}f(t)\,dt = F(s)$$
+:::
 
 ### Key Transforms
 
+::: {.property}
 | $f(t)$ | $F(s)$ |
 |--------|--------|
 | $1$ | $\frac{1}{s}$ |
@@ -83,6 +135,7 @@ $$\mathcal{L}\{f(t)\} = \int_0^\infty e^{-st}f(t)\,dt = F(s)$$
 | $\cos(at)$ | $\frac{s}{s^2 + a^2}$ |
 | $y'$ | $sY(s) - y(0)$ |
 | $y''$ | $s^2Y(s) - sy(0) - y'(0)$ |
+:::
 
 ---
 
@@ -93,3 +146,28 @@ $$\mathcal{L}\{f(t)\} = \int_0^\infty e^{-st}f(t)\,dt = F(s)$$
 3. Solve: $y'' + 4y = 0$ (homogeneous 2nd order)
 4. Solve using Laplace: $y'' + y = 1$, $y(0) = 0$, $y'(0) = 1$
 5. Solve: $y'' - y' - 12y = 0$
+
+::: {.callout-tip collapse="true"}
+## Answer Key
+1. $\frac{dy}{y} = 3x^2\,dx \implies \ln|y| = x^3 + C \implies y = Ce^{x^3}$
+2. $\mu = e^x \implies y = \frac{1}{3}e^{2x} + Ce^{-x}$
+3. $r^2 + 4 = 0 \implies r = \pm 2i \implies y = C_1\cos 2x + C_2\sin 2x$
+4. $Y(s) = \frac{1}{s(s^2+1)} + \frac{1}{s^2+1} = \frac{1}{s} - \frac{s}{s^2+1} \implies y = 1 - \cos t + \sin t$
+5. $r^2 - r - 12 = 0 \implies (r-4)(r+3) = 0 \implies y = C_1e^{4x} + C_2e^{-3x}$
+:::
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Differential Equation** | An equation involving a function and its derivatives |
+| **Separable Equation** | An equation where variables can be separated |
+| **Integrating Factor** | A function multiplied to make an equation exact |
+| **Characteristic Equation** | Polynomial equation whose roots determine the solution |
+| **Homogeneous** | A differential equation equal to zero |
+| **Non-Homogeneous** | A differential equation equal to a non-zero function |
+| **Laplace Transform** | An integral transform that converts ODEs to algebraic equations |
+| **Initial Value Problem** | A DE with specified initial conditions |
+| **Particular Solution** | A solution to the non-homogeneous equation |

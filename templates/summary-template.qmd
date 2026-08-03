@@ -3,6 +3,16 @@ title: "Trigonometry - One Page Summary"
 type: summary
 level: high
 grade: 11
+difficulty: 3
+estimated_time: 5min
+tags: [summary, trigonometry, formulas, grade-11]
+learning_objectives:
+  - Review key trigonometric formulas quickly
+  - Reference essential identities and values
+concepts: [sine, cosine, tangent, unit-circle, identities, law-of-sines, law-of-cosines]
+related_topics:
+  - content/high/trigonometry/index.qmd
+  - content/high/calculus/index.qmd
 format:
   html:
     toc: false

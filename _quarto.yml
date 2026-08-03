@@ -21,9 +21,9 @@ book:
         - content/middle/statistics/index.qmd
     - part: "High School (Grade 10-12)"
       chapters:
-        - content/high/calculus/index.qmd
         - content/high/trigonometry/index.qmd
         - content/high/advanced-algebra/index.qmd
+        - content/high/calculus/index.qmd
     - part: "College Level"
       chapters:
         - content/college/linear-algebra/index.qmd

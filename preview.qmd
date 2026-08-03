@@ -1,6 +1,7 @@
 ---
 title: "Math Docs — System Preview"
 format: html
+tags: [preview, documentation, tools]
 toc: false
 number-sections: false
 ---

@@ -3,17 +3,44 @@ title: "Fractions and Decimals"
 type: lesson
 level: primary
 grade: 5
+difficulty: 2
+estimated_time: 25min
+tags: [fractions, decimals, percentages, grade-5, number-sense]
+learning_objectives:
+  - Identify and classify types of fractions
+  - Find equivalent fractions
+  - Compare fractions with like and unlike denominators
+  - Add and subtract fractions
+  - Convert between fractions, decimals, and percentages
+concepts: [fraction, numerator, denominator, equivalent-fractions, common-denominator, decimal, percentage]
+related_topics:
+  - content/primary/arithmetic/index.qmd
+  - content/middle/algebra/index.qmd
+---
+
+## Learning Objectives
+
+By the end of this lesson, you will be able to:
+1. Identify and classify types of fractions
+2. Find equivalent fractions
+3. Compare fractions with like and unlike denominators
+4. Add and subtract fractions
+5. Convert between fractions, decimals, and percentages
+
 ---
 
 ## What is a Fraction?
 
-A fraction represents part of a whole:
+::: {.definition}
+A **fraction** represents part of a whole. It has two parts: the **numerator** (top) and the **denominator** (bottom).
+:::
 
 $$\frac{3}{4} \quad \text{3 out of 4 equal parts}$$
 
 Numerator (top) = parts we have \
 Denominator (bottom) = total equal parts
 
+::: {.property}
 ### Types of Fractions
 
 | Type | Example | Description |
@@ -21,44 +48,68 @@ Denominator (bottom) = total equal parts
 | Proper | $\frac{3}{4}$ | Numerator < Denominator |
 | Improper | $\frac{7}{4}$ | Numerator $\ge$ Denominator |
 | Mixed Number | $1\frac{3}{4}$ | Whole + proper fraction |
+:::
+
+---
 
 ## Equivalent Fractions
 
-Fractions that represent the same amount:
+::: {.definition}
+**Equivalent fractions** represent the same amount but have different numerators and denominators.
+:::
 
 $$\frac{1}{2} = \frac{2}{4} = \frac{3}{6} = \frac{4}{8}$$
 
 Multiply or divide both numerator and denominator by the same number:
 
+::: {.example}
 $$\frac{2}{5} = \frac{2 \times 3}{5 \times 3} = \frac{6}{15}$$
+:::
+
+---
 
 ## Comparing Fractions
 
-When denominators are the same, compare numerators:
-
+::: {.property}
+**Same denominator:** Compare numerators directly.
 $$\frac{3}{8} < \frac{5}{8} \quad \text{(since } 3 < 5)$$
+:::
 
 When denominators differ, find a common denominator:
 
+::: {.example}
 Compare $\frac{2}{3}$ and $\frac{3}{5}$:
 
 $$\frac{2}{3} = \frac{10}{15}, \quad \frac{3}{5} = \frac{9}{15}$$
 
 Since $10 > 9$, $\frac{2}{3} > \frac{3}{5}$
+:::
+
+---
 
 ## Adding and Subtracting Fractions
 
-**Same denominator:** Add/subtract numerators only
+::: {.property}
+**Same denominator:** Add/subtract numerators only.
 
+**Different denominators:** Find common denominator first.
+:::
+
+::: {.example}
+**Same denominator:**
 $$\frac{2}{7} + \frac{3}{7} = \frac{5}{7}$$
 
-**Different denominators:** Find common denominator first
-
+**Different denominators:**
 $$\frac{1}{4} + \frac{1}{3} = \frac{3}{12} + \frac{4}{12} = \frac{7}{12}$$
+:::
+
+---
 
 ## Fractions to Decimals
 
-Divide numerator by denominator:
+::: {.definition}
+A **decimal** is another way to write a fraction. Divide the numerator by the denominator.
+:::
 
 $$\frac{3}{4} = 3 \div 4 = 0.75$$
 $$\frac{1}{5} = 1 \div 5 = 0.2$$
@@ -66,20 +117,46 @@ $$\frac{1}{2} = 0.5 = 50\%$$
 
 ### Common Conversions
 
+::: {.example}
 | Fraction | Decimal | Percentage |
 |----------|---------|------------|
 | $\frac{1}{2}$ | $0.5$ | $50\%$ |
 | $\frac{1}{4}$ | $0.25$ | $25\%$ |
 | $\frac{3}{4}$ | $0.75$ | $75\%$ |
 | $\frac{1}{10}$ | $0.1$ | $10\%$ |
+:::
 
 ---
 
-::: {.callout-tip}
-## Try It Yourself!
+## Practice Problems
+
 1. Write $\frac{3}{5}$ as a decimal.
 2. Compare: $\frac{3}{7}$ ___ $\frac{4}{7}$
 3. Add: $\frac{2}{5} + \frac{1}{4}$
 4. Convert $\frac{2}{5}$ to a percentage.
 5. Is $\frac{10}{15}$ equivalent to $\frac{2}{3}$?
+
+::: {.callout-tip collapse="true"}
+## Answer Key
+1. $0.6$
+2. $\frac{3}{7} < \frac{4}{7}$
+3. $\frac{13}{20}$
+4. $40\%$
+5. Yes, $\frac{10}{15} = \frac{2}{3}$
 :::
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Fraction** | A number representing part of a whole |
+| **Numerator** | The top number of a fraction |
+| **Denominator** | The bottom number of a fraction |
+| **Equivalent Fractions** | Fractions that represent the same value |
+| **Proper Fraction** | A fraction where numerator < denominator |
+| **Improper Fraction** | A fraction where numerator ≥ denominator |
+| **Mixed Number** | A whole number combined with a proper fraction |
+| **Decimal** | A number written with a decimal point |
+| **Percentage** | A fraction expressed as part of 100 |

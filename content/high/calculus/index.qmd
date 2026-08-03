@@ -3,16 +3,46 @@ title: "Introduction to Calculus"
 type: lesson
 level: high
 grade: 12
+difficulty: 4
+estimated_time: 40min
+tags: [calculus, limits, derivatives, integrals, grade-12]
 prerequisites: Algebra, Trigonometry, Precalculus
+learning_objectives:
+  - Understand and evaluate limits
+  - Compute basic derivatives using rules
+  - Apply product, quotient, and chain rules
+  - Understand definite and indefinite integrals
+  - Apply the Fundamental Theorem of Calculus
+concepts: [limit, derivative, integral, derivative-rules, product-rule, quotient-rule, chain-rule, fundamental-theorem]
+related_topics:
+  - content/high/trigonometry/index.qmd
+  - content/high/advanced-algebra/index.qmd
+  - content/college/calculus-ii/index.qmd
+  - content/college/differential-eqs/index.qmd
+---
+
+## Learning Objectives
+
+By the end of this lesson, you will be able to:
+1. Understand and evaluate limits
+2. Compute basic derivatives using rules
+3. Apply product, quotient, and chain rules
+4. Understand definite and indefinite integrals
+5. Apply the Fundamental Theorem of Calculus
+
 ---
 
 ## Limits
 
-The limit describes behavior of a function as $x$ approaches a value:
+::: {.definition}
+The **limit** describes the behavior of a function as $x$ approaches a value:
 
 $$\lim_{x \to a} f(x) = L$$
+:::
 
-**Example:** $\lim_{x \to 2} (3x + 1) = 7$
+::: {.example}
+$$\lim_{x \to 2} (3x + 1) = 7$$
+:::
 
 ### One-Sided Limits
 
@@ -23,20 +53,27 @@ The limit exists iff both one-sided limits are equal.
 
 ### Limit Laws
 
+::: {.theorem}
 $$\begin{aligned}
 \lim_{x \to a} [f(x) \pm g(x)] &= \lim f(x) \pm \lim g(x) \\
 \lim_{x \to a} [f(x) \cdot g(x)] &= \lim f(x) \cdot \lim g(x) \\
 \lim_{x \to a} \frac{f(x)}{g(x)} &= \frac{\lim f(x)}{\lim g(x)} \quad (\lim g(x) \neq 0)
 \end{aligned}$$
+:::
+
+---
 
 ## Derivatives
 
-The derivative measures instantaneous rate of change (slope at a point):
+::: {.definition}
+The **derivative** measures instantaneous rate of change (slope at a point):
 
 $$f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}$$
+:::
 
 ### Basic Derivatives
 
+::: {.property}
 $$\begin{aligned}
 \frac{d}{dx}(x^n) &= nx^{n-1} \\
 \frac{d}{dx}(\sin x) &= \cos x \\
@@ -44,41 +81,56 @@ $$\begin{aligned}
 \frac{d}{dx}(e^x) &= e^x \\
 \frac{d}{dx}(\ln x) &= \frac{1}{x}
 \end{aligned}$$
+:::
 
 ### Rules
 
+::: {.theorem}
 **Product Rule:** $(fg)' = f'g + fg'$
 
 **Quotient Rule:** $\left(\frac{f}{g}\right)' = \frac{f'g - fg'}{g^2}$
 
 **Chain Rule:** $(f \circ g)' = f'(g(x)) \cdot g'(x)$
+:::
 
-### Example: Find $f'(x)$ when $f(x) = 3x^2 \sin x$
+::: {.example}
+Find $f'(x)$ when $f(x) = 3x^2 \sin x$:
 
 $$f'(x) = 6x \cdot \sin x + 3x^2 \cdot \cos x$$
+:::
+
+---
 
 ## Integrals
 
-The integral measures area under a curve:
+::: {.definition}
+The **integral** measures area under a curve:
 
 $$\int f(x) \, dx = F(x) + C \quad \text{where } F'(x) = f(x)$$
+:::
 
 ### Basic Integrals
 
+::: {.property}
 $$\begin{aligned}
 \int x^n \, dx &= \frac{x^{n+1}}{n+1} + C \quad (n \neq -1) \\
 \int \cos x \, dx &= \sin x + C \\
 \int \sin x \, dx &= -\cos x + C \\
 \int e^x \, dx &= e^x + C
 \end{aligned}$$
+:::
 
 ### Definite Integrals
 
+::: {.theorem}
 The Fundamental Theorem of Calculus:
 
 $$\int_a^b f(x) \, dx = F(b) - F(a)$$
+:::
 
-**Example:** $\int_1^3 x^2 \, dx = \left[\frac{x^3}{3}\right]_1^3 = \frac{27}{3} - \frac{1}{3} = \frac{26}{3}$
+::: {.example}
+$$\int_1^3 x^2 \, dx = \left[\frac{x^3}{3}\right]_1^3 = \frac{27}{3} - \frac{1}{3} = \frac{26}{3}$$
+:::
 
 ---
 
@@ -89,3 +141,27 @@ $$\int_a^b f(x) \, dx = F(b) - F(a)$$
 3. Use chain rule: $f(x) = \sin(3x)$
 4. Find $\int (4x^3 - 2x + 5) \, dx$
 5. Evaluate $\int_0^2 (x^2 + 1) \, dx$
+
+::: {.callout-tip collapse="true"}
+## Answer Key
+1. $4$
+2. $f'(x) = 20x^3 - 6x + 2$
+3. $f'(x) = 3\cos(3x)$
+4. $x^4 - x^2 + 5x + C$
+5. $\left[\frac{x^3}{3} + x\right]_0^2 = \frac{8}{3} + 2 = \frac{14}{3}$
+:::
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Limit** | The value a function approaches as the input approaches a value |
+| **Derivative** | The instantaneous rate of change of a function |
+| **Integral** | The area under a curve; the reverse of a derivative |
+| **Product Rule** | $(fg)' = f'g + fg'$ |
+| **Quotient Rule** | $\left(\frac{f}{g}\right)' = \frac{f'g - fg'}{g^2}$ |
+| **Chain Rule** | $(f \circ g)' = f'(g(x)) \cdot g'(x)$ |
+| **Antiderivative** | A function whose derivative is the given function |
+| **Fundamental Theorem** | Connects derivatives and definite integrals |

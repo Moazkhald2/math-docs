@@ -3,11 +3,36 @@ title: "Introduction to Algebra"
 type: lesson
 level: middle
 grade: 8
+difficulty: 2
+estimated_time: 30min
+tags: [algebra, linear-equations, inequalities, variables, grade-8]
+learning_objectives:
+  - Translate word problems into algebraic expressions
+  - Solve one-step, two-step, and multi-step linear equations
+  - Solve inequalities and graph solutions on a number line
+  - Apply algebra to real-world word problems
+concepts: [variable, expression, equation, linear-equation, inequality, solve-for-x, isolation]
+related_topics:
+  - content/primary/arithmetic/index.qmd
+  - content/high/advanced-algebra/index.qmd
+  - content/middle/geometry-proofs/index.qmd
+---
+
+## Learning Objectives
+
+By the end of this lesson, you will be able to:
+1. Translate word problems into algebraic expressions
+2. Solve one-step, two-step, and multi-step linear equations
+3. Solve inequalities and graph solutions on a number line
+4. Apply algebra to real-world word problems
+
 ---
 
 ## Variables and Expressions
 
-Algebra uses letters (variables) to represent unknown numbers.
+::: {.definition}
+**Algebra** uses letters (variables) to represent unknown numbers. An **expression** is a combination of numbers, variables, and operations.
+:::
 
 $$3x + 5 = 20$$
 
@@ -15,22 +40,29 @@ Here $x$ is the variable, $3x + 5$ is the expression.
 
 ### Translating Words to Algebra
 
+::: {.property}
 | Words | Algebra |
 |-------|---------|
 | A number plus 7 | $x + 7$ |
 | Twice a number | $2x$ |
 | 5 less than a number | $x - 5$ |
 | A number divided by 3 | $\frac{x}{3}$ |
+:::
+
+---
 
 ## Solving Linear Equations
 
 ### One-Step Equations
 
+::: {.example}
 $$x + 8 = 15 \implies x = 7$$
 $$3x = 21 \implies x = 7$$
+:::
 
 ### Two-Step Equations
 
+::: {.example}
 $$2x + 5 = 13$$
 
 $$\begin{aligned}
@@ -38,9 +70,11 @@ $$\begin{aligned}
 2x &= 8 \\
 x &= 4
 \end{aligned}$$
+:::
 
 ### Variables on Both Sides
 
+::: {.example}
 $$5x - 3 = 2x + 9$$
 
 $$\begin{aligned}
@@ -49,23 +83,30 @@ $$\begin{aligned}
 3x &= 12 \\
 x &= 4
 \end{aligned}$$
+:::
 
 ---
 
 ## Inequalities
 
-Similar to equations, but with $<, >, \le, \ge$:
+::: {.definition}
+An **inequality** is similar to an equation, but uses $<, >, \le, \ge$ instead of $=$.
+:::
 
+::: {.example}
 $$2x + 3 > 7$$
 
 $$\begin{aligned}
 2x &> 4 \\
 x &> 2
 \end{aligned}$$
+:::
 
+::: {.property}
 **Rule:** When multiplying/dividing by a negative number, flip the inequality sign.
 
 $$-2x < 6 \implies x > -3$$
+:::
 
 ---
 
@@ -78,13 +119,17 @@ $$-2x < 6 \implies x > -3$$
 
 ## Word Problems
 
+::: {.example}
 **Example:** The sum of a number and twice the number is $24$.
 
 Let $x$ be the number: $x + 2x = 24 \implies 3x = 24 \implies x = 8$
+:::
 
+::: {.example}
 **Example:** A rectangle has perimeter $36$ cm. The length is $3$ cm more than the width.
 
 Let $w$ be width: $2(w + 3) + 2w = 36 \implies 4w + 6 = 36 \implies w = 7.5$ cm
+:::
 
 ---
 
@@ -96,6 +141,15 @@ Let $w$ be width: $2(w + 3) + 2w = 36 \implies 4w + 6 = 36 \implies w = 7.5$ cm
 4. Solve: $3 - 2x \le 7$
 5. A number divided by $4$ equals $9$. Find the number.
 
+::: {.callout-tip collapse="true"}
+## Answer Key
+1. $x = 7$
+2. $x = 4$
+3. $x = -8$
+4. $x \ge -2$
+5. $x = 36$
+:::
+
 ::: {.callout-tip}
 ## Key Rules
 - Do the same operation to both sides
@@ -103,3 +157,17 @@ Let $w$ be width: $2(w + 3) + 2w = 36 \implies 4w + 6 = 36 \implies w = 7.5$ cm
 - Check your answer by substituting back
 - Flip inequality when multiplying by negative
 :::
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Variable** | A letter representing an unknown number |
+| **Expression** | A combination of numbers, variables, and operations |
+| **Equation** | A mathematical statement that two expressions are equal |
+| **Linear Equation** | An equation where the variable has power 1 |
+| **Inequality** | A statement that one expression is greater/less than another |
+| **Solution** | The value(s) that make an equation or inequality true |
+| **Isolate** | To get the variable alone on one side of the equation |

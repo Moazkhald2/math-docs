@@ -3,7 +3,16 @@ title: "Linear Equations - Practice Worksheet"
 type: worksheet
 level: middle
 grade: 8
-difficulty: medium
+difficulty: 2
+estimated_time: 30min
+tags: [worksheet, linear-equations, practice, grade-8]
+learning_objectives:
+  - Solve one-step, two-step, and multi-step linear equations
+  - Apply algebra to word problems
+concepts: [linear-equation, solve-for-x, distribution, word-problem]
+related_topics:
+  - content/middle/algebra/index.qmd
+  - content/primary/arithmetic/index.qmd
 format:
   html:
     toc: false
@@ -14,7 +23,7 @@ format:
 
 ---
 
-## Section A: One-Step Equations 🌟
+## Section A: One-Step Equations
 
 Solve for the variable:
 
@@ -28,7 +37,7 @@ Solve for the variable:
 
 ---
 
-## Section B: Two-Step Equations 🌟🌟
+## Section B: Two-Step Equations
 
 Solve:
 
@@ -46,7 +55,7 @@ Solve:
 
 ---
 
-## Section C: Variables on Both Sides 🌟🌟🌟
+## Section C: Variables on Both Sides
 
 Solve:
 
@@ -64,7 +73,7 @@ Solve:
 
 ---
 
-## Section D: Word Problems 🌟🌟🌟🌟
+## Section D: Word Problems
 
 13. The sum of a number and twice the number is $24$. Find the number.
 

@@ -1,6 +1,18 @@
 ---
 title: "Interactive Practice Exams"
 type: exam
+difficulty: 2
+estimated_time: 30min
+tags: [interactive, exam, self-grading, practice]
+learning_objectives:
+  - Practice exam-taking skills across math topics
+  - Receive instant feedback on answers
+  - Review explanations for incorrect answers
+concepts: [exam, self-assessment, timed-practice, instant-grading]
+related_topics:
+  - content/primary/arithmetic/index.qmd
+  - content/middle/algebra/index.qmd
+  - content/high/calculus/index.qmd
 format:
   html:
     toc: true
@@ -13,6 +25,7 @@ format:
 
 ## Available Exams
 
+::: {.property}
 | Exam | Level | Questions | Time |
 |------|-------|-----------|------|
 | **Arithmetic & Number Sense** | Primary (Grade 3-6) | 10 | 20 min |
@@ -20,6 +33,7 @@ format:
 | **Algebra Fundamentals** | High School | 10 | 30 min |
 | **Trigonometry** | High School (Grade 10-12) | 10 | 25 min |
 | **Calculus I** | High School / College | 10 | 35 min |
+:::
 
 ## Features
 
@@ -37,3 +51,14 @@ format:
 3. Answer questions (navigate with Previous/Next)
 4. Submit when done (or when timer runs out)
 5. Review your score and explanations
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Self-Grading** | Automatic scoring upon submission |
+| **Timed Practice** | An exam with a countdown timer |
+| **Instant Feedback** | Immediate results after submitting answers |
+| **PWA** | Progressive Web App — installable in browser |

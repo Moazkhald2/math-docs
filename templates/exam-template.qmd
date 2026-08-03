@@ -3,8 +3,18 @@ title: "Chapter 2 Test: Linear Equations"
 type: exam
 level: middle
 grade: 8
-duration: 45 minutes
+difficulty: 2
+estimated_time: 45min
+tags: [exam, linear-equations, grade-8, assessment]
 total-points: 50
+learning_objectives:
+  - Solve linear equations and inequalities
+  - Graph solutions on a number line
+  - Apply linear equations to word problems
+concepts: [linear-equation, inequality, slope, system-of-equations]
+related_topics:
+  - content/middle/algebra/index.qmd
+  - content/primary/arithmetic/index.qmd
 format:
   html:
     toc: false

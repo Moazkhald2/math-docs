@@ -3,17 +3,43 @@ title: "Linear Algebra"
 type: lesson
 level: college
 grade: 12+
+difficulty: 4
+estimated_time: 40min
+tags: [linear-algebra, vectors, matrices, eigenvalues, college]
 prerequisites: Calculus I, Precalculus
+learning_objectives:
+  - Perform vector operations (addition, scalar multiplication, dot product)
+  - Perform matrix operations (addition, multiplication, determinants)
+  - Solve systems of linear equations using Gaussian elimination
+  - Find eigenvalues and eigenvectors
+concepts: [vector, dot-product, matrix, identity-matrix, determinant, eigenvalue, eigenvector, gaussian-elimination, characteristic-equation]
+related_topics:
+  - content/high/calculus/index.qmd
+  - content/college/calculus-ii/index.qmd
+  - content/college/differential-eqs/index.qmd
+---
+
+## Learning Objectives
+
+By the end of this lesson, you will be able to:
+1. Perform vector operations (addition, scalar multiplication, dot product)
+2. Perform matrix operations (addition, multiplication, determinants)
+3. Solve systems of linear equations using Gaussian elimination
+4. Find eigenvalues and eigenvectors
+
 ---
 
 ## Vectors
 
+::: {.definition}
 A vector $\vec{v}$ in $\mathbb{R}^n$ is an ordered $n$-tuple:
 
 $$\vec{v} = \begin{bmatrix} v_1 \\ v_2 \\ \vdots \\ v_n \end{bmatrix}$$
+:::
 
 ### Vector Operations
 
+::: {.property}
 **Addition:** $\vec{u} + \vec{v} = \begin{bmatrix} u_1 + v_1 \\ u_2 + v_2 \\ \vdots \\ u_n + v_n \end{bmatrix}$
 
 **Scalar multiplication:** $c\vec{v} = \begin{bmatrix} cv_1 \\ cv_2 \\ \vdots \\ cv_n \end{bmatrix}$
@@ -21,29 +47,41 @@ $$\vec{v} = \begin{bmatrix} v_1 \\ v_2 \\ \vdots \\ v_n \end{bmatrix}$$
 **Dot product:** $\vec{u} \cdot \vec{v} = u_1v_1 + u_2v_2 + \cdots + u_nv_n$
 
 **Norm (length):** $\|\vec{v}\| = \sqrt{v_1^2 + v_2^2 + \cdots + v_n^2} = \sqrt{\vec{v} \cdot \vec{v}}$
+:::
 
 ### Properties of Dot Product
 
+::: {.theorem}
 - $\vec{u} \cdot \vec{v} = \|\vec{u}\|\|\vec{v}\|\cos\theta$
 - If $\vec{u} \cdot \vec{v} = 0$, vectors are orthogonal (perpendicular)
 - $\vec{u} \cdot \vec{v} = \vec{v} \cdot \vec{u}$ (commutative)
+:::
+
+---
 
 ## Matrices
 
 ### Matrix Operations
 
+::: {.property}
 **Addition:** $A + B$ — add corresponding entries
 
 **Matrix multiplication:** $AB$ — dot product of rows of $A$ with columns of $B$
 
 $$(AB)_{ij} = \sum_{k=1}^{m} A_{ik}B_{kj}$$
+:::
 
 ### Identity Matrix
 
+::: {.definition}
 $$I_n = \begin{bmatrix} 1 & 0 & \cdots & 0 \\ 0 & 1 & \cdots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \cdots & 1 \end{bmatrix}$$
+:::
+
+---
 
 ## Systems of Linear Equations
 
+::: {.example}
 $$\begin{cases}
 2x + 3y - z = 5 \\
 x - y + 2z = 1 \\
@@ -54,30 +92,43 @@ In matrix form: $A\vec{x} = \vec{b}$
 
 $$A = \begin{bmatrix} 2 & 3 & -1 \\ 1 & -1 & 2 \\ 3 & 2 & 1 \end{bmatrix}, \quad
 \vec{b} = \begin{bmatrix} 5 \\ 1 \\ 4 \end{bmatrix}$$
+:::
 
 ### Gaussian Elimination
 
-Convert to row-echelon form then back-substitute.
+::: {.definition}
+**Gaussian elimination** converts a system to row-echelon form, then back-substitutes to find the solution.
+:::
+
+---
 
 ## Determinants
 
+::: {.property}
 For a $2 \times 2$ matrix:
 $$\det\begin{bmatrix} a & b \\ c & d \end{bmatrix} = ad - bc$$
 
 For a $3 \times 3$ matrix:
 $$\det A = \sum_{j=1}^{3} (-1)^{1+j} a_{1j} \det(A_{1j})$$
+:::
+
+---
 
 ## Eigenvalues and Eigenvectors
 
+::: {.definition}
 $A\vec{v} = \lambda\vec{v}$ where $\vec{v} \neq \vec{0}$
 
 - $\lambda$ = eigenvalue
 - $\vec{v}$ = eigenvector
+:::
 
 ### Finding Eigenvalues
 
+::: {.property}
 Solve the characteristic equation:
 $$\det(A - \lambda I) = 0$$
+:::
 
 ### Finding Eigenvectors
 
@@ -92,3 +143,28 @@ Solve $(A - \lambda I)\vec{v} = \vec{0}$
 3. Solve: $\begin{cases} x + 2y = 5 \\ 3x - y = 1 \end{cases}$
 4. Find eigenvalues of $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$
 5. Find $\det\begin{bmatrix} 1 & 2 & 3 \\ 0 & 4 & 5 \\ 0 & 0 & 6 \end{bmatrix}$
+
+::: {.callout-tip collapse="true"}
+## Answer Key
+1. $\vec{u} \cdot \vec{v} = 1(3) + 2(0) + (-1)(4) = -1$
+2. $\begin{bmatrix} 19 & 22 \\ 43 & 50 \end{bmatrix}$
+3. $x = 1, y = 2$
+4. $\lambda = 3, 1$
+5. $\det = 1 \cdot 4 \cdot 6 = 24$
+:::
+
+---
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Vector** | An ordered list of numbers with magnitude and direction |
+| **Dot Product** | A scalar product of two vectors |
+| **Matrix** | A rectangular array of numbers |
+| **Identity Matrix** | A matrix that doesn't change other matrices under multiplication |
+| **Determinant** | A scalar value that describes a matrix's properties |
+| **Eigenvalue** | A scalar $\lambda$ such that $A\vec{v} = \lambda\vec{v}$ |
+| **Eigenvector** | A non-zero vector that only changes by a scalar factor |
+| **Gaussian Elimination** | Algorithm for solving linear systems |
+| **Row-Echelon Form** | A form where each leading entry is to the right of the one above |
