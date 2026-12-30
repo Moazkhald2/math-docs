@@ -29,3 +29,13 @@ exams/data.json
 diagrams/penrose/*.svg
 
 **/*.quarto_ipynb
+
+# Spec Kit / opencode agent folder
+.opencode/
+
+# Secrets & Graphify local knowledge graph
+.env
+.env.*
+!.env.example
+.dev.vars
+graphify-out/
